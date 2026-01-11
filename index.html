@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KolesTech — AI автоматизация контента</title>
+    
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700;800;900&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Иконки FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Наши стили -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Фавикон -->
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+    
+    <!-- Мета-теги -->
+    <meta name="description" content="KolesTech — AI автоматизация контента. Планировщик постов для Telegram, скачивание видео, AI копирайтер">
+    <meta name="keywords" content="AI, Telegram, планировщик, контент, автоматизация, KolesTech">
+    <meta name="author" content="KolesTech Team">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="KolesTech — AI автоматизация контента">
+    <meta property="og:description" content="Планируйте посты, скачивайте видео, создавайте контент с AI">
+    <meta property="og:image" content="assets/icons/logo.svg">
+    <meta property="og:url" content="https://koles-tech.ru">
+</head>
+<body>
+    <!-- Киберпанк фон -->
+    <div class="cyber-background">
+        <div class="grid-lines"></div>
+        <div class="floating-particles"></div>
+        <div class="data-streams"></div>
+    </div>
+    
+    <!-- Анимированный кибер-персонаж -->
+    <div class="cyber-character" id="cyberCharacter">
+        <div class="character-body">
+            <div class="character-head">
+                <div class="character-eye left"></div>
+                <div class="character-eye right"></div>
+            </div>
+            <div class="character-torso"></div>
+            <div class="character-arm left"></div>
+            <div class="character-arm right"></div>
+        </div>
+        <div class="character-glow"></div>
+    </div>
+    
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Логотип с молнией -->
+                <a href="#" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">Koles</span>
+                        <span class="logo-tech">Tech</span>
+                    </div>
+                </a>
+                
+                <!-- Основная навигация -->
+                <nav class="main-nav">
+                    <a href="#features" class="nav-link">
+                        <i class="fas fa-rocket"></i>
+                        <span>Возможности</span>
+                    </a>
+                    <a href="#tools" class="nav-link">
+                        <i class="fas fa-tools"></i>
+                        <span>Инструменты</span>
+                    </a>
+                    <a href="#pricing" class="nav-link">
+                        <i class="fas fa-tag"></i>
+                        <span>Тарифы</span>
+                    </a>
+                    <a href="html_pages/dashboard.html" class="nav-link">
+                        <i class="fas fa-user"></i>
+                        <span>Кабинет</span>
+                    </a>
+                </nav>
+                
+                <!-- Кнопки авторизации -->
+                <div class="auth-buttons">
+                    <button class="btn btn-outline" id="loginBtn">
+                        <i class="fas fa-sign-in-alt"></i>
+                        <span>Войти</span>
+                    </button>
+                    <button class="btn btn-primary btn-glow" id="registerBtn">
+                        <i class="fas fa-bolt"></i>
+                        <span>Начать бесплатно</span>
+                    </button>
+                </div>
+                
+                <!-- Мобильное меню -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Hero секция -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <!-- Бейдж MVP -->
+                <div class="hero-badge">
+                    <span class="badge-icon">🔥</span>
+                    <span class="badge-text">MVP 2026 • В РАЗРАБОТКЕ</span>
+                </div>
+                
+                <!-- Главный заголовок -->
+                <h1 class="hero-title">
+                    <span class="title-line">Автоматизация</span>
+                    <span class="title-line highlight">контента</span>
+                    <span class="title-line">будущего</span>
+                </h1>
+                
+                <!-- Подзаголовок -->
+                <p class="hero-subtitle">
+                    Планировщик постов для Telegram, скачивание видео с YouTube, AI копирайтер на Gemini.
+                    <br>Всё в одном месте с защитой от DDoS и SQL инъекций.
+                </p>
+                
+                <!-- Кнопки действий -->
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-large btn-glow" id="startFreeBtn">
+                        <i class="fas fa-bolt"></i>
+                        <span>Начать бесплатно</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    
+                    <button class="btn btn-outline btn-large" id="watchDemoBtn">
+                        <i class="fas fa-play"></i>
+                        <span>Смотреть демо</span>
+                    </button>
+                </div>
+                
+                <!-- Статистика в реальном времени -->
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" id="liveUsers">247</div>
+                        <div class="stat-label">Пользователей онлайн</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="totalPosts">8,452</div>
+                        <div class="stat-label">Постов создано</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="videosDownloaded">1,237</div>
+                        <div class="stat-label">Видео скачано</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Секция возможностей -->
+    <section class="features-section" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-accent">Возможности</span> KolesTech
+                </h2>
+                <p class="section-subtitle">Всё, что нужно для создания и управления контентом</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Карточка 1: Планировщик -->
+                <div class="feature-card">
+                    <div class="feature-icon available">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Планировщик постов</h3>
+                    <p class="feature-description">
+                        Отложенная публикация в Telegram. Планируйте посты на дни и недели вперёд.
+                    </p>
+                    <div class="feature-status">
+                        <span class="status-badge available">Доступно</span>
+                    </div>
+                    <button class="feature-action" onclick="window.location.href='html_pages/tools.html#scheduler'">
+                        <span>Попробовать</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Карточка 2: Скачивание видео -->
+                <div class="feature-card">
+                    <div class="feature-icon available">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <h3 class="feature-title">Скачивание видео</h3>
+                    <p class="feature-description">
+                        Загружайте видео с YouTube до 2K качества. Поддержка плейлистов.
+                    </p>
+                    <div class="feature-status">
+                        <span class="status-badge available">Доступно</span>
+                    </div>
+                    <button class="feature-action" onclick="window.location.href='html_pages/tools.html#downloader'">
+                        <span>Скачать</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Карточка 3: AI Копирайтер -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3 class="feature-title">AI Копирайтер</h3>
+                    <p class="feature-description">
+                        Создавайте посты с помощью AI на Gemini. 3 запроса в день бесплатно.
+                    </p>
+                    <div class="feature-status">
+                        <span class="status-badge beta">Beta</span>
+                    </div>
+                    <button class="feature-action" onclick="window.location.href='html_pages/tools.html#ai-copilot'">
+                        <span>Создать</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Карточка 4: Защита -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Защита DDoS</h3>
+                    <p class="feature-description">
+                        Продвинутая защита от атак, SQL инъекций и ботов. Ваши данные в безопасности.
+                    </p>
+                    <div class="feature-status">
+                        <span class="status-badge available">Активно</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Секция инструментов -->
+    <section class="tools-section" id="tools">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Инструменты для <span class="title-accent">контента</span>
+                </h2>
+                <p class="section-subtitle">Все необходимые инструменты в одном месте</p>
+            </div>
+            
+            <div class="tools-grid">
+                <!-- Инструмент 1 -->
+                <div class="tool-card">
+                    <div class="tool-header">
+                        <div class="tool-icon">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3 class="tool-title">Видео загрузчик</h3>
+                    </div>
+                    <div class="tool-body">
+                        <p>Скачивайте видео с YouTube в MP4, MP3 форматах</p>
+                        <ul class="tool-features">
+                            <li><i class="fas fa-check"></i> До 2K качества</li>
+                            <li><i class="fas fa-check"></i> Поддержка плейлистов</li>
+                            <li><i class="fas fa-check"></i> Быстрая конвертация</li>
+                        </ul>
+                    </div>
+                    <div class="tool-footer">
+                        <button class="btn btn-outline" onclick="window.location.href='html_pages/tools.html#downloader'">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span>Открыть</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Инструмент 2 -->
+                <div class="tool-card">
+                    <div class="tool-header">
+                        <div class="tool-icon">
+                            <i class="fas fa-edit"></i>
+                        </div>
+                        <h3 class="tool-title">AI Копирайтер</h3>
+                    </div>
+                    <div class="tool-body">
+                        <p>Генерируйте текст с помощью Gemini AI</p>
+                        <ul class="tool-features">
+                            <li><i class="fas fa-check"></i> 3 запроса/день (бесплатно)</li>
+                            <li><i class="fas fa-check"></i> 6 запросов/день (Pro)</li>
+                            <li><i class="fas fa-check"></i> Подбор хештегов</li>
+                        </ul>
+                    </div>
+                    <div class="tool-footer">
+                        <button class="btn btn-outline" onclick="window.location.href='html_pages/tools.html#ai-copilot'">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span>Открыть</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Инструмент 3 -->
+                <div class="tool-card">
+                    <div class="tool-header">
+                        <div class="tool-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3 class="tool-title">Планировщик</h3>
+                    </div>
+                    <div class="tool-body">
+                        <p>Отложенная публикация в Telegram</p>
+                        <ul class="tool-features">
+                            <li><i class="fas fa-check"></i> Планирование по времени</li>
+                            <li><i class="fas fa-check"></i> Поддержка медиа</li>
+                            <li><i class="fas fa-check"></i> История публикаций</li>
+                        </ul>
+                    </div>
+                    <div class="tool-footer">
+                        <button class="btn btn-outline" onclick="window.location.href='html_pages/tools.html#scheduler'">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span>Открыть</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Секция тарифов -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Простые <span class="title-accent">тарифы</span>
+                </h2>
+                <p class="section-subtitle">Начните бесплатно, расширяйте возможности по мере роста</p>
+            </div>
+            
+            <div class="pricing-cards">
+                <!-- Бесплатный тариф -->
+                <div class="pricing-card free">
+                    <div class="pricing-header">
+                        <div class="plan-badge">Бесплатно</div>
+                        <h3 class="plan-name">Starter</h3>
+                        <div class="plan-price">
+                            <span class="price">0₽</span>
+                            <span class="period">/ навсегда</span>
+                        </div>
+                    </div>
+                    
+                    <div class="plan-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>1 Telegram канал</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>3 поста в месяц</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Видео до 720p</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>3 AI запроса/день</span>
+                        </div>
+                        <div class="feature-item disabled">
+                            <i class="fas fa-times"></i>
+                            <span>Планировщик</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-outline btn-block" onclick="window.location.href='html_pages/auth.html?plan=free'">
+                        Начать бесплатно
+                    </button>
+                </div>
+                
+                <!-- Стандартный тариф -->
+                <div class="pricing-card standard">
+                    <div class="pricing-header">
+                        <div class="plan-badge popular">Популярный</div>
+                        <h3 class="plan-name">Standard</h3>
+                        <div class="plan-price">
+                            <span class="price">$5</span>
+                            <span class="period">/ месяц</span>
+                        </div>
+                    </div>
+                    
+                    <div class="plan-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>3 Telegram канала</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>8 постов в месяц</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Видео до 2K</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>6 AI запросов/день</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Планировщик</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary btn-block" onclick="window.location.href='html_pages/auth.html?plan=standard'">
+                        Выбрать Standard
+                    </button>
+                </div>
+                
+                <!-- Pro тариф -->
+                <div class="pricing-card pro">
+                    <div class="pricing-header">
+                        <div class="plan-badge">Pro</div>
+                        <h3 class="plan-name">Professional</h3>
+                        <div class="plan-price">
+                            <span class="price">$15</span>
+                            <span class="period">/ месяц</span>
+                        </div>
+                    </div>
+                    
+                    <div class="plan-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Безлимит каналов</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Безлимит постов</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Видео 4K</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>20 AI запросов/день</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check"></i>
+                            <span>Все инструменты</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary btn-block btn-glow" onclick="window.location.href='html_pages/auth.html?plan=pro'">
+                        Выбрать Pro
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Футер -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Информация -->
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <div class="logo">
+                            <div class="logo-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="logo-text">
+                                <span class="logo-main">Koles</span>
+                                <span class="logo-tech">Tech</span>
+                            </div>
+                        </div>
+                        <p class="footer-tagline">
+                            AI автоматизация контента будущего
+                        </p>
+                    </div>
+                    
+                    <div class="footer-contact">
+                        <p>По вопросам и сотрудничеству:</p>
+                        <a href="mailto:contact@koles-tech.ru" class="contact-email">
+                            <i class="fas fa-envelope"></i>
+                            contact@koles-tech.ru
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Ссылки -->
+                <div class="footer-links">
+                    <div class="link-column">
+                        <h4>Продукт</h4>
+                        <a href="#features">Возможности</a>
+                        <a href="#tools">Инструменты</a>
+                        <a href="#pricing">Тарифы</a>
+                        <a href="html_pages/dashboard.html">Кабинет</a>
+                    </div>
+                    
+                    <div class="link-column">
+                        <h4>Поддержка</h4>
+                        <a href="html_pages/legal.html">Политика</a>
+                        <a href="html_pages/legal.html#terms">Условия</a>
+                        <a href="html_pages/legal.html#cookies">Cookies</a>
+                    </div>
+                    
+                    <div class="link-column">
+                        <h4>Соцсети</h4>
+                        <a href="https://t.me/KolesTech" target="_blank">
+                            <i class="fab fa-telegram"></i> Telegram
+                        </a>
+                        <a href="https://github.com/KolesTech" target="_blank">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Копирайт -->
+            <div class="footer-bottom">
+                <p>© 2026 KolesTech. Все права защищены.</p>
+                <p class="footer-note">Домен: koles-tech.ru • MVP версия</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Модальные окна (скрыты по умолчанию) -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+    
+    <!-- Модалка логина -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <!-- Содержимое будет добавлено через JS -->
+        </div>
+    </div>
+    
+    <!-- Модалка регистрации -->
+    <div class="modal" id="registerModal">
+        <div class="modal-content">
+            <!-- Содержимое будет добавлено через JS -->
+        </div>
+    </div>
+    
+    <!-- Уведомления -->
+    <div class="notifications-container" id="notifications"></div>
+    
+    <!-- Подключаем скрипты -->
+    <script src="script.js"></script>
+</body>
+</html>

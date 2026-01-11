@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Авторизация — KolesTech</title>
+    
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700;800&family=Orbitron:wght@400;700&family=Rajdhani:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Иконки -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Стили -->
+    <link rel="stylesheet" href="../styles.css">
+    
+    <!-- Фавикон -->
+    <link rel="icon" href="../assets/icons/favicon.ico">
+</head>
+<body class="auth-page">
+    <!-- Киберпанк фон -->
+    <div class="cyber-background">
+        <div class="grid-lines"></div>
+        <div class="floating-particles"></div>
+    </div>
+    
+    <!-- Шапка -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="../index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">Koles</span>
+                        <span class="logo-tech">Tech</span>
+                    </div>
+                </a>
+                
+                <nav class="main-nav">
+                    <a href="../index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Главная</span>
+                    </a>
+                    <a href="../index.html#features" class="nav-link">
+                        <i class="fas fa-rocket"></i>
+                        <span>Возможности</span>
+                    </a>
+                    <a href="../index.html#pricing" class="nav-link">
+                        <i class="fas fa-tag"></i>
+                        <span>Тарифы</span>
+                    </a>
+                    <a href="legal.html" class="nav-link">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>Политика</span>
+                    </a>
+                </nav>
+                
+                <div class="auth-buttons">
+                    <button class="btn btn-outline" onclick="window.location.href='../index.html'">
+                        <i class="fas fa-arrow-left"></i>
+                        <span>Назад</span>
+                    </button>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Основной контент -->
+    <main class="auth-main">
+        <div class="container">
+            <div class="auth-container">
+                <!-- Переключатель форм -->
+                <div class="auth-tabs">
+                    <div class="tab-header">
+                        <button class="tab-btn active" data-tab="login">
+                            <i class="fas fa-sign-in-alt"></i>
+                            <span>Вход</span>
+                        </button>
+                        <button class="tab-btn" data-tab="register">
+                            <i class="fas fa-user-plus"></i>
+                            <span>Регистрация</span>
+                        </button>
+                    </div>
+                    
+                    <!-- Форма входа -->
+                    <div class="tab-content active" id="loginTab">
+                        <div class="auth-card">
+                            <div class="auth-header">
+                                <h2>
+                                    <i class="fas fa-lock"></i>
+                                    Вход в аккаунт
+                                </h2>
+                                <p>Введите ваши учетные данные для входа</p>
+                            </div>
+                            
+                            <form id="loginForm" class="auth-form">
+                                <div class="form-group">
+                                    <label for="loginEmail">
+                                        <i class="fas fa-envelope"></i>
+                                        Email адрес
+                                    </label>
+                                    <input type="email" id="loginEmail" required placeholder="ваш@email.com">
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="loginPassword">
+                                        <i class="fas fa-key"></i>
+                                        Пароль
+                                    </label>
+                                    <input type="password" id="loginPassword" required placeholder="••••••••">
+                                    <div class="password-actions">
+                                        <label class="checkbox">
+                                            <input type="checkbox" id="rememberMe">
+                                            <span>Запомнить меня</span>
+                                        </label>
+                                        <a href="#" class="forgot-password" onclick="showForgotPasswordModal()">
+                                            Забыли пароль?
+                                        </a>
+                                    </div>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary btn-block btn-large">
+                                    <i class="fas fa-sign-in-alt"></i>
+                                    <span>Войти в аккаунт</span>
+                                </button>
+                                
+                                <div class="auth-divider">
+                                    <span>или войдите через</span>
+                                </div>
+                                
+                                <div class="social-auth">
+                                    <button type="button" class="btn btn-social telegram" onclick="loginWithTelegram()">
+                                        <i class="fab fa-telegram"></i>
+                                        <span>Telegram</span>
+                                    </button>
+                                    <button type="button" class="btn btn-social google" onclick="loginWithGoogle()">
+                                        <i class="fab fa-google"></i>
+                                        <span>Google</span>
+                                    </button>
+                                </div>
+                            </form>
+                            
+                            <div class="auth-footer">
+                                <p>Нет аккаунта? <a href="#" class="switch-tab" data-tab="register">Зарегистрируйтесь</a></p>
+                                <p class="small">Нажимая "Войти", вы соглашаетесь с <a href="legal.html">политикой конфиденциальности</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Форма регистрации -->
+                    <div class="tab-content" id="registerTab">
+                        <div class="auth-card">
+                            <div class="auth-header">
+                                <h2>
+                                    <i class="fas fa-user-plus"></i>
+                                    Создание аккаунта
+                                </h2>
+                                <p>Создайте аккаунт для доступа ко всем функциям</p>
+                            </div>
+                            
+                            <form id="registerForm" class="auth-form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="regName">
+                                            <i class="fas fa-user"></i>
+                                            Имя
+                                        </label>
+                                        <input type="text" id="regName" required placeholder="Ваше имя">
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="regTelegram">
+                                            <i class="fab fa-telegram"></i>
+                                            Telegram
+                                        </label>
+                                        <input type="text" id="regTelegram" required placeholder="@username">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="regEmail">
+                                        <i class="fas fa-envelope"></i>
+                                        Email адрес
+                                    </label>
+                                    <input type="email" id="regEmail" required placeholder="ваш@email.com">
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="regPassword">
+                                            <i class="fas fa-key"></i>
+                                            Пароль
+                                        </label>
+                                        <input type="password" id="regPassword" required placeholder="••••••••">
+                                        <div class="password-strength" id="passwordStrength">
+                                            <div class="strength-bar"></div>
+                                            <div class="strength-text">Надежность пароля</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="regPasswordConfirm">
+                                            <i class="fas fa-key"></i>
+                                            Подтверждение
+                                        </label>
+                                        <input type="password" id="regPasswordConfirm" required placeholder="••••••••">
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label class="checkbox">
+                                        <input type="checkbox" id="acceptTerms" required>
+                                        <span>Я принимаю <a href="legal.html">условия использования</a> и <a href="legal.html">политику конфиденциальности</a></span>
+                                    </label>
+                                    
+                                    <label class="checkbox">
+                                        <input type="checkbox" id="subscribeNews">
+                                        <span>Получать новости и обновления о KolesTech</span>
+                                    </label>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-primary btn-block btn-large">
+                                    <i class="fas fa-user-plus"></i>
+                                    <span>Создать аккаунт</span>
+                                </button>
+                            </form>
+                            
+                            <div class="auth-footer">
+                                <p>Уже есть аккаунт? <a href="#" class="switch-tab" data-tab="login">Войдите</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Форма подтверждения email -->
+                    <div class="tab-content" id="verifyTab">
+                        <div class="auth-card">
+                            <div class="auth-header">
+                                <h2>
+                                    <i class="fas fa-envelope-circle-check"></i>
+                                    Подтверждение email
+                                </h2>
+                                <p>Мы отправили код подтверждения на ваш email</p>
+                            </div>
+                            
+                            <form id="verifyForm" class="auth-form">
+                                <div class="verification-info">
+                                    <div class="verification-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <p id="verifyEmailText">Код отправлен на email@example.com</p>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="verifyCode">Код подтверждения</label>
+                                    <div class="code-inputs">
+                                        <input type="text" maxlength="1" class="code-input" data-index="0">
+                                        <input type="text" maxlength="1" class="code-input" data-index="1">
+                                        <input type="text" maxlength="1" class="code-input" data-index="2">
+                                        <input type="text" maxlength="1" class="code-input" data-index="3">
+                                        <input type="text" maxlength="1" class="code-input" data-index="4">
+                                        <input type="text" maxlength="1" class="code-input" data-index="5">
+                                    </div>
+                                    <input type="hidden" id="verifyCode" required>
+                                </div>
+                                
+                                <div class="verification-actions">
+                                    <button type="submit" class="btn btn-primary">
+                                        <i class="fas fa-check"></i>
+                                        Подтвердить
+                                    </button>
+                                    
+                                    <div class="resend-section">
+                                        <p id="resendTimer">Отправить код повторно через: <span id="timer">60</span> сек</p>
+                                        <button type="button" class="btn-link" id="resendCodeBtn" disabled onclick="resendVerificationCode()">
+                                            Отправить снова
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                            
+                            <div class="auth-footer">
+                                <p>Не получили код? <a href="#" onclick="showSupportModal()">Связаться с поддержкой</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Информация о преимуществах -->
+                <div class="auth-benefits">
+                    <div class="benefits-header">
+                        <h3>Почему KolesTech?</h3>
+                        <p>Присоединяйтесь к тысячам пользователей</p>
+                    </div>
+                    
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="benefit-content">
+                                <h4>Быстрый старт</h4>
+                                <p>Начните работать за 2 минуты</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <div class="benefit-content">
+                                <h4>Безопасность</h4>
+                                <p>Ваши данные защищены</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <div class="benefit-content">
+                                <h4>AI помощник</h4>
+                                <p>3 бесплатных запроса в день</p>
+                            </div>
+                        </div>
+                        
+                        <div class="benefit-item">
+                            <div class="benefit-icon">
+                                <i class="fas fa-video"></i>
+                            </div>
+                            <div class="benefit-content">
+                                <h4>Видео загрузчик</h4>
+                                <p>Скачивайте видео с YouTube</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonials">
+                        <div class="testimonial">
+                            <div class="testimonial-content">
+                                "KolesTech изменил мой подход к созданию контента. Теперь всё автоматизировано!"
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="author-info">
+                                    <strong>Александр</strong>
+                                    <span>Создатель контента</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Футер -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <div class="logo">
+                            <div class="logo-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="logo-text">
+                                <span class="logo-main">Koles</span>
+                                <span class="logo-tech">Tech</span>
+                            </div>
+                        </div>
+                        <p class="footer-tagline">
+                            Авторизация • AI автоматизация контента
+                        </p>
+                    </div>
+                    
+                    <div class="footer-contact">
+                        <p>Нужна помощь? Свяжитесь с нами:</p>
+                        <a href="mailto:support@koles-tech.ru" class="contact-email">
+                            <i class="fas fa-envelope"></i>
+                            support@koles-tech.ru
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-column">
+                        <h4>Справка</h4>
+                        <a href="#" onclick="showHelpModal()">Частые вопросы</a>
+                        <a href="#" onclick="showGuideModal()">Руководство</a>
+                        <a href="legal.html">Политика конфиденциальности</a>
+                        <a href="legal.html#terms">Условия использования</a>
+                    </div>
+                    
+                    <div class="link-column">
+                        <h4>Поддержка</h4>
+                        <a href="https://t.me/koles_support" target="_blank">Telegram чат</a>
+                        <a href="https://t.me/KolesTechBot" target="_blank">Telegram бот</a>
+                        <a href="#" onclick="showBugReportModal()">Сообщить об ошибке</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 KolesTech. Все права защищены.</p>
+                <p class="footer-note">Домен: koles-tech.ru • Версия 2026.1.0</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Модальные окна -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+    
+    <!-- Модалка восстановления пароля -->
+    <div class="modal" id="forgotPasswordModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h2>
+                <i class="fas fa-key"></i>
+                Восстановление пароля
+            </h2>
+            <form id="forgotPasswordForm">
+                <div class="form-group">
+                    <label for="resetEmail">Email адрес</label>
+                    <input type="email" id="resetEmail" required placeholder="ваш@email.com">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">
+                    <i class="fas fa-paper-plane"></i>
+                    Отправить инструкции
+                </button>
+            </form>
+            <p class="modal-footer">
+                Вспомнили пароль? <a href="#" onclick="switchToTab('login')">Войти</a>
+            </p>
+        </div>
+    </div>
+    
+    <!-- Подключаем скрипты -->
+    <script src="../script.js"></script>
+    <script src="auth.js"></script>
+    
+    <style>
+        .auth-page {
+            background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 100%);
+            min-height: 100vh;
+        }
+        
+        .auth-main {
+            padding: 140px 0 80px;
+            min-height: calc(100vh - 200px);
+            display: flex;
+            align-items: center;
+        }
+        
+        .auth-container {
+            display: grid;
+            grid-template-columns: 1fr 400px;
+            gap: 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .auth-tabs {
+            background: rgba(20, 20, 40, 0.8);
+            border-radius: var(--border-radius-lg);
+            border: 1px solid var(--border-color);
+            backdrop-filter: blur(10px);
+            overflow: hidden;
+        }
+        
+        .tab-header {
+            display: flex;
+            background: rgba(0, 0, 0, 0.3);
+            border-bottom: 1px solid var(--border-color);
+        }
+        
+        .tab-btn {
+            flex: 1;
+            padding: 20px;
+            background: none;
+            border: none;
+            color: var(--text-secondary);
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: var(--transition-fast);
+            position: relative;
+        }
+        
+        .tab-btn:hover {
+            color: var(--text-primary);
+            background: rgba(0, 243, 255, 0.05);
+        }
+        
+        .tab-btn.active {
+            color: var(--neon-blue);
+            background: rgba(0, 243, 255, 0.1);
+        }
+        
+        .tab-btn.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: var(--gradient-primary);
+        }
+        
+        .tab-content {
+            display: none;
+            padding: 40px;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .tab-content.active {
+            display: block;
+        }
+        
+        .auth-card {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        
+        .auth-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .auth-header h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        
+        .auth-header p {
+            color: var(--text-secondary);
+        }
+        
+        .auth-form {
+            margin-bottom: 30px;
+        }
+        
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .form-group label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+        
+        .form-group input {
+            width: 100%;
+        }
+        
+        .password-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 10px;
+            font-size: 14px;
+        }
+        
+        .checkbox {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            user-select: none;
+        }
+        
+        .checkbox input[type="checkbox"] {
+            width: 16px;
+            height: 16px;
+            accent-color: var(--neon-blue);
+        }
+        
+        .forgot-password {
+            color: var(--neon-blue);
+            text-decoration: none;
+        }
+        
+        .forgot-password:hover {
+            text-decoration: underline;
+        }
+        
+        .password-strength {
+            margin-top: 10px;
+        }
+        
+        .strength-bar {
+            height: 4px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 2px;
+            overflow: hidden;
+            margin-bottom: 5px;
+        }
+        
+        .strength-bar::after {
+            content: '';
+            display: block;
+            height: 100%;
+            width: 0%;
+            background: #ff0000;
+            transition: width 0.3s ease;
+        }
+        
+        .strength-text {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+        
+        .auth-divider {
+            text-align: center;
+            margin: 25px 0;
+            position: relative;
+        }
+        
+        .auth-divider::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: var(--border-color);
+        }
+        
+        .auth-divider span {
+            background: var(--bg-card);
+            padding: 0 15px;
+            position: relative;
+            z-index: 1;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+        
+        .social-auth {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .btn-social {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 12px;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: var(--transition-fast);
+        }
+        
+        .btn-social.telegram {
+            background: #0088cc;
+            color: white;
+        }
+        
+        .btn-social.google {
+            background: #ffffff;
+            color: #333333;
+        }
+        
+        .btn-social:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+        
+        .auth-footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+        
+        .auth-footer a {
+            color: var(--neon-blue);
+            text-decoration: none;
+        }
+        
+        .auth-footer a:hover {
+            text-decoration: underline;
+        }
+        
+        .auth-footer .small {
+            font-size: 12px;
+            margin-top: 10px;
+            opacity: 0.7;
+        }
+        
+        .verification-info {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .verification-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: rgba(0, 243, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            color: var(--neon-blue);
+            margin: 0 auto 20px;
+        }
+        
+        .code-inputs {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        
+        .code-input {
+            width: 50px;
+            height: 60px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: 700;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--border-color);
+            border-radius: var(--border-radius);
+            color: var(--text-primary);
+            transition: var(--transition-fast);
+        }
+        
+        .code-input:focus {
+            border-color: var(--neon-blue);
+            background: rgba(0, 243, 255, 0.05);
+            outline: none;
+            box-shadow: 0 0 10px rgba(0, 243, 255, 0.2);
+        }
+        
+        .verification-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+        
+        .resend-section {
+            text-align: center;
+        }
+        
+        .resend-section p {
+            margin-bottom: 10px;
+            color: var(--text-secondary);
+        }
+        
+        .btn-link {
+            background: none;
+            border: none;
+            color: var(--neon-blue);
+            cursor: pointer;
+            font-size: 14px;
+            padding: 0;
+        }
+        
+        .btn-link:hover {
+            text-decoration: underline;
+        }
+        
+        .auth-benefits {
+            background: rgba(20, 20, 40, 0.6);
+            border-radius: var(--border-radius-lg);
+            border: 1px solid var(--border-color);
+            padding: 30px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .benefits-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .benefits-header h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        
+        .benefits-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(0, 243, 255, 0.1);
+            transition: var(--transition-fast);
+        }
+        
+        .benefit-item:hover {
+            border-color: var(--neon-blue);
+            transform: translateX(5px);
+        }
+        
+        .benefit-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: white;
+            flex-shrink: 0;
+        }
+        
+        .benefit-content h4 {
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+        
+        .benefit-content p {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+        
+        .testimonials {
+            padding-top: 30px;
+            border-top: 1px solid rgba(0, 243, 255, 0.1);
+        }
+        
+        .testimonial {
+            background: rgba(0, 243, 255, 0.05);
+            border-radius: var(--border-radius);
+            padding: 20px;
+            border-left: 3px solid var(--neon-blue);
+        }
+        
+        .testimonial-content {
+            font-style: italic;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .author-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .author-info {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .author-info strong {
+            font-size: 14px;
+        }
+        
+        .author-info span {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 992px) {
+            .auth-container {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            
+            .auth-benefits {
+                display: none;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .auth-main {
+                padding: 120px 0 40px;
+            }
+            
+            .tab-content {
+                padding: 25px;
+            }
+            
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            
+            .social-auth {
+                flex-direction: column;
+            }
+            
+            .code-input {
+                width: 40px;
+                height: 50px;
+                font-size: 20px;
+            }
+        }
+    </style>
+    
+    <script>
+        // Основные функции для auth.html
+        document.addEventListener('DOMContentLoaded', function() {
+            // Проверяем параметры URL
+            const urlParams = new URLSearchParams(window.location.search);
+            const tab = urlParams.get('tab') || 'login';
+            const plan = urlParams.get('plan');
+            const verify = urlParams.get('verify');
+            
+            // Если есть параметр verify, показываем форму подтверждения
+            if (verify) {
+                showVerificationTab();
+                document.getElementById('verifyEmailText').textContent = 
+                    `Код отправлен на ${localStorage.getItem('pendingEmail') || 'ваш email'}`;
+            }
+            // Иначе показываем выбранную вкладку
+            else {
+                switchToTab(tab);
+            }
+            
+            // Если выбран план, сохраняем его
+            if (plan) {
+                localStorage.setItem('selectedPlan', plan);
+            }
+            
+            // Переключатели вкладок
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const tabId = this.getAttribute('data-tab');
+                    switchToTab(tabId);
+                });
+            });
+            
+            // Переключатели через ссылки
+            document.querySelectorAll('.switch-tab').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const tabId = this.getAttribute('data-tab');
+                    switchToTab(tabId);
+                });
+            });
+            
+            // Форма входа
+            document.getElementById('loginForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                handleLogin();
+            });
+            
+            // Форма регистрации
+            document.getElementById('registerForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                handleRegister();
+            });
+            
+            // Форма подтверждения
+            document.getElementById('verifyForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                handleVerification();
+            });
+            
+            // Валидация пароля
+            document.getElementById('regPassword').addEventListener('input', function() {
+                validatePassword(this.value);
+            });
+            
+            // Автоперемещение по полям кода подтверждения
+            document.querySelectorAll('.code-input').forEach(input => {
+                input.addEventListener('input', function() {
+                    const index = parseInt(this.getAttribute('data-index'));
+                    const value = this.value;
+                    
+                    if (value && index < 5) {
+                        document.querySelector(`.code-input[data-index="${index + 1}"]`).focus();
+                    }
+                    
+                    updateVerificationCode();
+                });
+                
+                input.addEventListener('keydown', function(e) {
+                    if (e.key === 'Backspace' && !this.value) {
+                        const index = parseInt(this.getAttribute('data-index'));
+                        if (index > 0) {
+                            document.querySelector(`.code-input[data-index="${index - 1}"]`).focus();
+                        }
+                    }
+                });
+            });
+            
+            // Мобильное меню
+            document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+                const nav = document.querySelector('.main-nav');
+                this.classList.toggle('active');
+                nav.classList.toggle('active');
+            });
+        });
+        
+        function switchToTab(tabId) {
+            // Скрываем все вкладки
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Показываем выбранную вкладку
+            const tab = document.getElementById(tabId + 'Tab');
+            const btn = document.querySelector(`.tab-btn[data-tab="${tabId}"]`);
+            
+            if (tab && btn) {
+                tab.classList.add('active');
+                btn.classList.add('active');
+            }
+        }
+        
+        function showVerificationTab() {
+            switchToTab('verify');
+            
+            // Запускаем таймер для повторной отправки
+            startResendTimer();
+        }
+        
+        function handleLogin() {
+            const email = document.getElementById('loginEmail').value;
+            const password = document.getElementById('loginPassword').value;
+            const rememberMe = document.getElementById('rememberMe').checked;
+            
+            // Валидация
+            if (!email || !password) {
+                alert('Заполните все поля');
+                return;
+            }
+            
+            // Показываем загрузку
+            const submitBtn = document.querySelector('#loginForm button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<div class="spinner"></div> Вход...';
+            submitBtn.disabled = true;
+            
+            // Симуляция API запроса
+            setTimeout(() => {
+                // Сохраняем пользователя
+                const user = {
+                    id: Date.now(),
+                    email: email,
+                    name: email.split('@')[0],
+                    plan: localStorage.getItem('selectedPlan') || 'free',
+                    posts: 0,
+                    videos: 0,
+                    aiUsed: 0,
+                    aiLimit: 3,
+                    registeredAt: new Date().toISOString(),
+                    emailVerified: true
+                };
+                
+                localStorage.setItem('kolesTechUser', JSON.stringify(user));
+                localStorage.setItem('kolesTechToken', 'token-' + Date.now());
+                
+                if (rememberMe) {
+                    localStorage.setItem('rememberMe', 'true');
+                }
+                
+                // Восстанавливаем кнопку
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                
+                // Успех
+                alert('Успешный вход! Перенаправляем в личный кабинет...');
+                
+                // Перенаправление
+                setTimeout(() => {
+                    window.location.href = 'dashboard.html';
+                }, 1000);
+                
+            }, 1500);
+        }
+        
+        function handleRegister() {
+            const name = document.getElementById('regName').value;
+            const email = document.getElementById('regEmail').value;
+            const telegram = document.getElementById('regTelegram').value;
+            const password = document.getElementById('regPassword').value;
+            const passwordConfirm = document.getElementById('regPasswordConfirm').value;
+            const acceptTerms = document.getElementById('acceptTerms').checked;
+            
+            // Валидация
+            if (!name || !email || !telegram || !password || !passwordConfirm) {
+                alert('Заполните все поля');
+                return;
+            }
+            
+            if (password !== passwordConfirm) {
+                alert('Пароли не совпадают');
+                return;
+            }
+            
+            if (!acceptTerms) {
+                alert('Необходимо принять условия использования');
+                return;
+            }
+            
+            if (password.length < 6) {
+                alert('Пароль должен быть не менее 6 символов');
+                return;
+            }
+            
+            // Показываем загрузку
+            const submitBtn = document.querySelector('#registerForm button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<div class="spinner"></div> Регистрация...';
+            submitBtn.disabled = true;
+            
+            // Симуляция API запроса
+            setTimeout(() => {
+                // Сохраняем временные данные
+                localStorage.setItem('pendingRegistration', JSON.stringify({
+                    name: name,
+                    email: email,
+                    telegram: telegram,
+                    password: password,
+                    plan: localStorage.getItem('selectedPlan') || 'free'
+                }));
+                
+                localStorage.setItem('pendingEmail', email);
+                
+                // Восстанавливаем кнопку
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                
+                // Показываем форму подтверждения
+                showVerificationTab();
+                
+            }, 2000);
+        }
+        
+        function handleVerification() {
+            const code = document.getElementById('verifyCode').value;
+            
+            if (!code || code.length !== 6) {
+                alert('Введите корректный код');
+                return;
+            }
+            
+            // Показываем загрузку
+            const submitBtn = document.querySelector('#verifyForm button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<div class="spinner"></div> Проверка...';
+            submitBtn.disabled = true;
+            
+            // Симуляция проверки кода
+            setTimeout(() => {
+                // Получаем данные регистрации
+                const pendingData = JSON.parse(localStorage.getItem('pendingRegistration'));
+                
+                if (!pendingData) {
+                    alert('Данные регистрации не найдены');
+                    submitBtn.innerHTML = originalText;
+                    submitBtn.disabled = false;
+                    return;
+                }
+                
+                // Создаем пользователя
+                const user = {
+                    id: Date.now(),
+                    name: pendingData.name,
+                    email: pendingData.email,
+                    telegram: pendingData.telegram,
+                    plan: pendingData.plan,
+                    posts: 0,
+                    videos: 0,
+                    aiUsed: 0,
+                    aiLimit: 3,
+                    registeredAt: new Date().toISOString(),
+                    emailVerified: true
+                };
+                
+                localStorage.setItem('kolesTechUser', JSON.stringify(user));
+                localStorage.setItem('kolesTechToken', 'token-' + Date.now());
+                
+                // Очищаем временные данные
+                localStorage.removeItem('pendingRegistration');
+                localStorage.removeItem('pendingEmail');
+                
+                // Восстанавливаем кнопку
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
+                
+                // Успех
+                alert('Email подтвержден! Аккаунт создан. Перенаправляем...');
+                
+                // Перенаправление
+                setTimeout(() => {
+                    window.location.href = 'dashboard.html';
+                }, 1000);
+                
+            }, 1500);
+        }
+        
+        function validatePassword(password) {
+            const strengthBar = document.querySelector('.strength-bar');
+            const strengthText = document.querySelector('.strength-text');
+            
+            let strength = 0;
+            let color = '#ff0000';
+            let text = 'Слабый';
+            
+            if (password.length >= 6) strength++;
+            if (password.length >= 8) strength++;
+            if (/[A-Z]/.test(password)) strength++;
+            if (/[0-9]/.test(password)) strength++;
+            if (/[^A-Za-z0-9]/.test(password)) strength++;
+            
+            switch(strength) {
+                case 0:
+                case 1:
+                    color = '#ff0000';
+                    text = 'Слабый';
+                    break;
+                case 2:
+                case 3:
+                    color = '#ff9900';
+                    text = 'Средний';
+                    break;
+                case 4:
+                    color = '#ffff00';
+                    text = 'Хороший';
+                    break;
+                case 5:
+                    color = '#00ff00';
+                    text = 'Отличный';
+                    break;
+            }
+            
+            strengthBar.style.width = (strength * 20) + '%';
+            strengthBar.style.backgroundColor = color;
+            strengthText.textContent = text;
+            strengthText.style.color = color;
+        }
+        
+        function updateVerificationCode() {
+            let code = '';
+            document.querySelectorAll('.code-input').forEach(input => {
+                code += input.value;
+            });
+            document.getElementById('verifyCode').value = code;
+        }
+        
+        function startResendTimer() {
+            let timeLeft = 60;
+            const timerElement = document.getElementById('timer');
+            const resendBtn = document.getElementById('resendCodeBtn');
+            
+            const timer = setInterval(() => {
+                timeLeft--;
+                timerElement.textContent = timeLeft;
+                
+                if (timeLeft <= 0) {
+                    clearInterval(timer);
+                    timerElement.textContent = '0';
+                    resendBtn.disabled = false;
+                    document.querySelector('#resendTimer').style.display = 'none';
+                }
+            }, 1000);
+        }
+        
+        function resendVerificationCode() {
+            // Симуляция повторной отправки кода
+            alert('Код подтверждения отправлен повторно');
+            startResendTimer();
+            document.querySelector('#resendTimer').style.display = 'block';
+            document.getElementById('resendCodeBtn').disabled = true;
+        }
+        
+        function showForgotPasswordModal() {
+            // Реализация модалки восстановления пароля
+            document.getElementById('forgotPasswordModal').classList.add('active');
+            document.getElementById('modalOverlay').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+        
+        function loginWithTelegram() {
+            alert('Вход через Telegram будет доступен в следующей версии');
+        }
+        
+        function loginWithGoogle() {
+            alert('Вход через Google будет доступен в следующей версии');
+        }
+    </script>
+</body>
+</html>

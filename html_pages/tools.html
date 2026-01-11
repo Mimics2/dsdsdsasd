@@ -1,0 +1,1786 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Инструменты — KolesTech</title>
+    
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700;800&family=Orbitron:wght@400;700&family=Rajdhani:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Иконки -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Стили -->
+    <link rel="stylesheet" href="../styles.css">
+    
+    <!-- Фавикон -->
+    <link rel="icon" href="../assets/icons/favicon.ico">
+</head>
+<body class="tools-page">
+    <!-- Киберпанк фон -->
+    <div class="cyber-background">
+        <div class="grid-lines"></div>
+        <div class="floating-particles"></div>
+    </div>
+    
+    <!-- Шапка -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="../index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">Koles</span>
+                        <span class="logo-tech">Tech</span>
+                    </div>
+                </a>
+                
+                <nav class="main-nav">
+                    <a href="../index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Главная</span>
+                    </a>
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fas fa-user"></i>
+                        <span>Кабинет</span>
+                    </a>
+                    <a href="#downloader" class="nav-link">
+                        <i class="fas fa-download"></i>
+                        <span>Видео</span>
+                    </a>
+                    <a href="#ai-copilot" class="nav-link">
+                        <i class="fas fa-robot"></i>
+                        <span>AI</span>
+                    </a>
+                    <a href="#scheduler" class="nav-link">
+                        <i class="fas fa-calendar-alt"></i>
+                        <span>Планировщик</span>
+                    </a>
+                </nav>
+                
+                <div class="auth-buttons">
+                    <button class="btn btn-outline" onclick="window.location.href='dashboard.html'">
+                        <i class="fas fa-tachometer-alt"></i>
+                        <span>Кабинет</span>
+                    </button>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Основной контент -->
+    <main class="tools-main">
+        <div class="container">
+            <!-- Заголовок -->
+            <div class="tools-header">
+                <h1 class="tools-title">
+                    <i class="fas fa-tools"></i>
+                    Инструменты KolesTech
+                </h1>
+                <p class="tools-subtitle">Все необходимые инструменты для создания и управления контентом</p>
+            </div>
+            
+            <!-- Навигация по инструментам -->
+            <nav class="tools-nav">
+                <a href="#downloader" class="tool-nav-link active" data-tool="downloader">
+                    <div class="nav-icon">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <div class="nav-text">
+                        <span>Видео загрузчик</span>
+                        <small>YouTube, VK, TikTok</small>
+                    </div>
+                </a>
+                
+                <a href="#ai-copilot" class="tool-nav-link" data-tool="ai-copilot">
+                    <div class="nav-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="nav-text">
+                        <span>AI Копирайтер</span>
+                        <small>Gemini AI</small>
+                    </div>
+                </a>
+                
+                <a href="#scheduler" class="tool-nav-link" data-tool="scheduler">
+                    <div class="nav-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="nav-text">
+                        <span>Планировщик</span>
+                        <small>Telegram</small>
+                    </div>
+                </a>
+                
+                <a href="#editor" class="tool-nav-link" data-tool="editor">
+                    <div class="nav-icon">
+                        <i class="fas fa-edit"></i>
+                    </div>
+                    <div class="nav-text">
+                        <span>Редактор</span>
+                        <small>Текст + фото</small>
+                    </div>
+                </a>
+                
+                <a href="#analytics" class="tool-nav-link" data-tool="analytics">
+                    <div class="nav-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <div class="nav-text">
+                        <span>Аналитика</span>
+                        <small>Статистика</small>
+                    </div>
+                </a>
+            </nav>
+            
+            <!-- Контент инструментов -->
+            <div class="tools-content">
+                <!-- Инструмент 1: Видео загрузчик -->
+                <section class="tool-section active" id="downloaderSection">
+                    <div class="tool-header">
+                        <h2>
+                            <i class="fas fa-download"></i>
+                            Видео загрузчик
+                        </h2>
+                        <p>Скачивайте видео с YouTube, VK, TikTok и других платформ</p>
+                    </div>
+                    
+                    <div class="tool-body">
+                        <div class="download-form">
+                            <div class="form-group">
+                                <label for="videoUrl">
+                                    <i class="fas fa-link"></i>
+                                    Ссылка на видео
+                                </label>
+                                <div class="input-with-button">
+                                    <input type="url" id="videoUrl" placeholder="https://www.youtube.com/watch?v=...">
+                                    <button class="btn btn-primary" onclick="pasteFromClipboard()">
+                                        <i class="fas fa-paste"></i>
+                                        Вставить
+                                    </button>
+                                </div>
+                                <div class="url-examples">
+                                    <span>Примеры:</span>
+                                    <a href="#" onclick="setExampleUrl('youtube')">YouTube</a>
+                                    <a href="#" onclick="setExampleUrl('vk')">VK</a>
+                                    <a href="#" onclick="setExampleUrl('tiktok')">TikTok</a>
+                                </div>
+                            </div>
+                            
+                            <div class="format-options">
+                                <h4>Формат и качество</h4>
+                                <div class="format-grid">
+                                    <div class="format-option">
+                                        <input type="radio" name="format" id="formatMp4" value="mp4" checked>
+                                        <label for="formatMp4">
+                                            <i class="fas fa-file-video"></i>
+                                            <span>MP4 (Видео)</span>
+                                            <small>Стандартное качество</small>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="format-option">
+                                        <input type="radio" name="format" id="formatMp3" value="mp3">
+                                        <label for="formatMp3">
+                                            <i class="fas fa-file-audio"></i>
+                                            <span>MP3 (Аудио)</span>
+                                            <small>Только звук</small>
+                                        </label>
+                                    </div>
+                                    
+                                    <div class="format-option">
+                                        <input type="radio" name="format" id="formatBest" value="best">
+                                        <label for="formatBest">
+                                            <i class="fas fa-crown"></i>
+                                            <span>Лучшее качество</span>
+                                            <small>До 2K</small>
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div class="quality-selector">
+                                    <label for="videoQuality">Качество видео:</label>
+                                    <select id="videoQuality">
+                                        <option value="360">360p (Низкое)</option>
+                                        <option value="480">480p (Среднее)</option>
+                                        <option value="720" selected>720p (HD)</option>
+                                        <option value="1080">1080p (Full HD)</option>
+                                        <option value="1440">1440p (2K) - Pro</option>
+                                        <option value="2160">2160p (4K) - Pro</option>
+                                    </select>
+                                    <div class="plan-badge" id="qualityBadge">Free</div>
+                                </div>
+                            </div>
+                            
+                            <div class="advanced-options">
+                                <div class="accordion">
+                                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                                        <h4>
+                                            <i class="fas fa-cogs"></i>
+                                            Дополнительные настройки
+                                        </h4>
+                                        <i class="fas fa-chevron-down"></i>
+                                    </div>
+                                    <div class="accordion-content">
+                                        <div class="form-group">
+                                            <label class="checkbox">
+                                                <input type="checkbox" id="extractAudio">
+                                                <span>Извлечь только аудио</span>
+                                            </label>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label class="checkbox">
+                                                <input type="checkbox" id="subtitles">
+                                                <span>Скачать субтитры</span>
+                                            </label>
+                                        </div>
+                                        
+                                        <div class="form-group">
+                                            <label for="filename">Имя файла:</label>
+                                            <input type="text" id="filename" placeholder="Мое видео">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button class="btn btn-primary btn-large" onclick="startDownload()" id="downloadBtn">
+                                    <i class="fas fa-download"></i>
+                                    <span>Начать скачивание</span>
+                                </button>
+                                <div class="action-info">
+                                    <p><i class="fas fa-info-circle"></i> Лимит: 200 MB для Free, 2 GB для Pro</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="download-history">
+                            <h4>
+                                <i class="fas fa-history"></i>
+                                История загрузок
+                            </h4>
+                            <div class="history-list" id="downloadHistory">
+                                <!-- История будет загружена через JS -->
+                                <div class="empty-state">
+                                    <i class="fas fa-clock-rotate-left"></i>
+                                    <p>Нет истории загрузок</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Инструмент 2: AI Копирайтер -->
+                <section class="tool-section" id="aiCopilotSection">
+                    <div class="tool-header">
+                        <h2>
+                            <i class="fas fa-robot"></i>
+                            AI Копирайтер
+                        </h2>
+                        <p>Создавайте уникальный контент с помощью Gemini AI</p>
+                    </div>
+                    
+                    <div class="tool-body">
+                        <div class="ai-status">
+                            <div class="ai-counter">
+                                <div class="counter-icon">
+                                    <i class="fas fa-bolt"></i>
+                                </div>
+                                <div class="counter-info">
+                                    <div class="counter-value" id="aiRequestsCounter">3/3</div>
+                                    <div class="counter-label">запросов сегодня</div>
+                                </div>
+                            </div>
+                            <div class="ai-plan">
+                                <span>Ваш тариф: <strong id="currentAiPlan">Free</strong></span>
+                                <button class="btn btn-sm btn-outline" onclick="showUpgradeModal()">
+                                    Улучшить
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="ai-form">
+                            <div class="form-group">
+                                <label for="aiPrompt">
+                                    <i class="fas fa-comment-dots"></i>
+                                    Опишите, что нужно создать
+                                </label>
+                                <textarea id="aiPrompt" rows="4" placeholder="Например: 'Создай пост про киберпанк технологии для Telegram канала'"></textarea>
+                                <div class="prompt-examples">
+                                    <span>Примеры запросов:</span>
+                                    <button class="example-btn" onclick="setExamplePrompt('post')">Пост для Telegram</button>
+                                    <button class="example-btn" onclick="setExamplePrompt('article')">Статья</button>
+                                    <button class="example-btn" onclick="setExamplePrompt('hashtags')">Хештеги</button>
+                                </div>
+                            </div>
+                            
+                            <div class="ai-settings">
+                                <div class="setting-group">
+                                    <label for="aiTone">Тон текста:</label>
+                                    <select id="aiTone">
+                                        <option value="professional">Профессиональный</option>
+                                        <option value="casual" selected>Неформальный</option>
+                                        <option value="funny">Юмористический</option>
+                                        <option value="inspiring">Вдохновляющий</option>
+                                        <option value="urgent">Срочный</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="setting-group">
+                                    <label for="aiLength">Длина текста:</label>
+                                    <select id="aiLength">
+                                        <option value="short">Короткий (1-2 абзаца)</option>
+                                        <option value="medium" selected>Средний (3-5 абзацев)</option>
+                                        <option value="long">Длинный (6+ абзацев)</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="setting-group">
+                                    <label for="aiLanguage">Язык:</label>
+                                    <select id="aiLanguage">
+                                        <option value="ru" selected>Русский</option>
+                                        <option value="en">Английский</option>
+                                        <option value="es">Испанский</option>
+                                        <option value="de">Немецкий</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="ai-actions">
+                                <button class="btn btn-primary btn-large" onclick="generateWithAI()" id="generateBtn">
+                                    <i class="fas fa-magic"></i>
+                                    <span>Сгенерировать текст</span>
+                                </button>
+                                <div class="action-tips">
+                                    <p><i class="fas fa-lightbulb"></i> Совет: Будьте конкретны в запросе для лучшего результата</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="ai-results">
+                            <div class="results-header">
+                                <h4>
+                                    <i class="fas fa-scroll"></i>
+                                    Результат
+                                </h4>
+                                <div class="results-actions">
+                                    <button class="btn btn-sm btn-outline" onclick="copyAiResult()">
+                                        <i class="fas fa-copy"></i>
+                                        Копировать
+                                    </button>
+                                    <button class="btn btn-sm btn-outline" onclick="saveAiResult()">
+                                        <i class="fas fa-save"></i>
+                                        Сохранить
+                                    </button>
+                                    <button class="btn btn-sm btn-outline" onclick="sendToScheduler()">
+                                        <i class="fas fa-calendar-plus"></i>
+                                        Запланировать
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="results-content" id="aiResults">
+                                <div class="empty-state">
+                                    <i class="fas fa-robot"></i>
+                                    <p>Текст будет сгенерирован здесь</p>
+                                    <p class="small">Используйте форму выше для создания контента</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="ai-history">
+                            <h4>
+                                <i class="fas fa-history"></i>
+                                История генераций
+                            </h4>
+                            <div class="history-list" id="aiHistoryList">
+                                <div class="history-item">
+                                    <div class="history-content">
+                                        <p class="history-prompt">Создай пост про киберпанк технологии</p>
+                                        <p class="history-result">Киберпанк технологии меняют наш мир...</p>
+                                    </div>
+                                    <div class="history-meta">
+                                        <span class="history-time">Сегодня, 14:30</span>
+                                        <span class="history-tokens">145 токенов</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Инструмент 3: Планировщик -->
+                <section class="tool-section" id="schedulerSection">
+                    <div class="tool-header">
+                        <h2>
+                            <i class="fas fa-calendar-alt"></i>
+                            Планировщик постов
+                        </h2>
+                        <p>Планируйте публикации в Telegram на дни и недели вперед</p>
+                    </div>
+                    
+                    <div class="tool-body">
+                        <div class="scheduler-form">
+                            <div class="form-group">
+                                <label for="postChannel">
+                                    <i class="fab fa-telegram"></i>
+                                    Telegram канал
+                                </label>
+                                <select id="postChannel">
+                                    <option value="" disabled selected>Выберите канал</option>
+                                    <option value="channel1">Мой канал</option>
+                                </select>
+                                <div class="channel-actions">
+                                    <button class="btn btn-sm btn-outline" onclick="showConnectChannelModal()">
+                                        <i class="fas fa-plus"></i>
+                                        Добавить канал
+                                    </button>
+                                    <button class="btn btn-sm btn-outline" onclick="refreshChannels()">
+                                        <i class="fas fa-sync-alt"></i>
+                                        Обновить
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="postContent">
+                                    <i class="fas fa-edit"></i>
+                                    Текст поста
+                                </label>
+                                <textarea id="postContent" rows="6" placeholder="Напишите текст поста..."></textarea>
+                                <div class="content-tools">
+                                    <button class="tool-btn" onclick="insertEmoji()">
+                                        <i class="fas fa-smile"></i>
+                                        Эмодзи
+                                    </button>
+                                    <button class="tool-btn" onclick="insertHashtags()">
+                                        <i class="fas fa-hashtag"></i>
+                                        Хештеги
+                                    </button>
+                                    <button class="tool-btn" onclick="loadFromAi()">
+                                        <i class="fas fa-robot"></i>
+                                        Из AI
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="postMedia">
+                                        <i class="fas fa-image"></i>
+                                        Медиа файлы
+                                    </label>
+                                    <div class="file-upload">
+                                        <input type="file" id="postMedia" accept="image/*,video/*" multiple hidden>
+                                        <label for="postMedia" class="upload-label">
+                                            <i class="fas fa-cloud-upload-alt"></i>
+                                            <span>Загрузить файлы</span>
+                                        </label>
+                                        <div class="upload-info">
+                                            <span>Макс. 10 файлов, 20 MB каждый</span>
+                                        </div>
+                                    </div>
+                                    <div class="media-preview" id="mediaPreview"></div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="postSchedule">
+                                        <i class="fas fa-clock"></i>
+                                        Время публикации
+                                    </label>
+                                    <input type="datetime-local" id="postSchedule">
+                                    <div class="schedule-options">
+                                        <button class="btn btn-sm btn-outline" onclick="setTime('now')">
+                                            Сейчас
+                                        </button>
+                                        <button class="btn btn-sm btn-outline" onclick="setTime('tomorrow')">
+                                            Завтра
+                                        </button>
+                                        <button class="btn btn-sm btn-outline" onclick="setTime('weekend')">
+                                            Выходные
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button class="btn btn-primary btn-large" onclick="schedulePost()" id="scheduleBtn">
+                                    <i class="fas fa-calendar-plus"></i>
+                                    <span>Запланировать публикацию</span>
+                                </button>
+                                <button class="btn btn-outline" onclick="saveDraft()">
+                                    <i class="fas fa-save"></i>
+                                    Сохранить черновик
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="scheduled-posts">
+                            <div class="posts-header">
+                                <h4>
+                                    <i class="fas fa-calendar-check"></i>
+                                    Запланированные посты
+                                </h4>
+                                <div class="posts-filters">
+                                    <select id="postsFilter" onchange="filterPosts()">
+                                        <option value="all">Все посты</option>
+                                        <option value="today">Сегодня</option>
+                                        <option value="week">На неделе</option>
+                                        <option value="future">Будущие</option>
+                                        <option value="past">Прошедшие</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div class="posts-list" id="scheduledPostsList">
+                                <div class="empty-state">
+                                    <i class="fas fa-calendar"></i>
+                                    <p>Нет запланированных постов</p>
+                                    <p class="small">Создайте свой первый запланированный пост</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Футер -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <div class="logo">
+                            <div class="logo-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="logo-text">
+                                <span class="logo-main">Koles</span>
+                                <span class="logo-tech">Tech</span>
+                            </div>
+                        </div>
+                        <p class="footer-tagline">
+                            Инструменты • AI автоматизация контента
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-column">
+                        <h4>Инструменты</h4>
+                        <a href="#downloader">Видео загрузчик</a>
+                        <a href="#ai-copilot">AI Копирайтер</a>
+                        <a href="#scheduler">Планировщик</a>
+                        <a href="#editor">Редактор</a>
+                    </div>
+                    
+                    <div class="link-column">
+                        <h4>Поддержка</h4>
+                        <a href="mailto:support@koles-tech.ru">Email поддержки</a>
+                        <a href="https://t.me/koles_support" target="_blank">Telegram чат</a>
+                        <a href="#" onclick="showHelpModal()">Руководство</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 KolesTech. Все права защищены.</p>
+                <p class="footer-note">Инструменты в стадии активной разработки</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Модальные окна -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+    
+    <!-- Модалка подключения канала -->
+    <div class="modal" id="connectChannelModal">
+        <div class="modal-content">
+            <!-- Содержимое будет добавлено через JS -->
+        </div>
+    </div>
+    
+    <!-- Подключаем скрипты -->
+    <script src="../script.js"></script>
+    <script src="tools.js"></script>
+    
+    <style>
+        .tools-page {
+            background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 100%);
+            min-height: 100vh;
+        }
+        
+        .tools-main {
+            padding: 140px 0 80px;
+        }
+        
+        .tools-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .tools-title {
+            font-size: 42px;
+            font-weight: 900;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .tools-subtitle {
+            font-size: 18px;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .tools-nav {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 40px;
+            overflow-x: auto;
+            padding-bottom: 10px;
+            scrollbar-width: thin;
+        }
+        
+        .tool-nav-link {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 20px;
+            background: rgba(20, 20, 40, 0.6);
+            border-radius: var(--border-radius);
+            border: 1px solid var(--border-color);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            min-width: 200px;
+            flex-shrink: 0;
+        }
+        
+        .tool-nav-link:hover {
+            border-color: var(--neon-blue);
+            transform: translateY(-3px);
+        }
+        
+        .tool-nav-link.active {
+            background: rgba(0, 243, 255, 0.1);
+            border-color: var(--neon-blue);
+            box-shadow: 0 0 20px rgba(0, 243, 255, 0.2);
+        }
+        
+        .nav-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            color: white;
+        }
+        
+        .nav-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .nav-text span {
+            font-weight: 700;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+        
+        .nav-text small {
+            font-size: 12px;
+            color: var(--text-secondary);
+        }
+        
+        .tools-content {
+            background: rgba(20, 20, 40, 0.6);
+            border-radius: var(--border-radius-lg);
+            border: 1px solid var(--border-color);
+            backdrop-filter: blur(10px);
+            overflow: hidden;
+        }
+        
+        .tool-section {
+            display: none;
+            padding: 40px;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .tool-section.active {
+            display: block;
+        }
+        
+        .tool-header {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(0, 243, 255, 0.1);
+        }
+        
+        .tool-header h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .tool-body {
+            display: grid;
+            gap: 40px;
+        }
+        
+        /* Стили для видео загрузчика */
+        .download-form {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: var(--border-radius);
+            padding: 30px;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+        }
+        
+        .input-with-button {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+        
+        .input-with-button input {
+            flex: 1;
+        }
+        
+        .url-examples {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-top: 10px;
+        }
+        
+        .url-examples a {
+            color: var(--neon-blue);
+            text-decoration: none;
+        }
+        
+        .url-examples a:hover {
+            text-decoration: underline;
+        }
+        
+        .format-options {
+            margin: 30px 0;
+        }
+        
+        .format-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .format-option {
+            position: relative;
+        }
+        
+        .format-option input {
+            position: absolute;
+            opacity: 0;
+            cursor: pointer;
+        }
+        
+        .format-option label {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.03);
+            border: 2px solid transparent;
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+        
+        .format-option input:checked + label {
+            border-color: var(--neon-blue);
+            background: rgba(0, 243, 255, 0.1);
+        }
+        
+        .format-option label i {
+            font-size: 24px;
+            color: var(--neon-blue);
+        }
+        
+        .format-option label span {
+            font-weight: 600;
+        }
+        
+        .format-option label small {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+        
+        .quality-selector {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .quality-selector select {
+            flex: 1;
+            max-width: 200px;
+        }
+        
+        .plan-badge {
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+        
+        .plan-badge.free {
+            background: rgba(0, 243, 255, 0.1);
+            color: var(--neon-blue);
+            border: 1px solid rgba(0, 243, 255, 0.3);
+        }
+        
+        .plan-badge.pro {
+            background: rgba(157, 0, 255, 0.1);
+            color: var(--neon-purple);
+            border: 1px solid rgba(157, 0, 255, 0.3);
+        }
+        
+        .accordion {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(0, 243, 255, 0.1);
+            overflow: hidden;
+            margin-top: 20px;
+        }
+        
+        .accordion-header {
+            padding: 15px 20px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+        }
+        
+        .accordion-header h4 {
+            margin: 0;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .accordion-content {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .accordion.active .accordion-content {
+            max-height: 300px;
+            padding: 20px;
+        }
+        
+        .form-actions {
+            margin-top: 30px;
+            text-align: center;
+        }
+        
+        .action-info {
+            margin-top: 15px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+        
+        .download-history {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: var(--border-radius);
+            padding: 25px;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+        }
+        
+        .history-list {
+            margin-top: 20px;
+        }
+        
+        /* Стили для AI Копирайтера */
+        .ai-status {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: var(--border-radius);
+            padding: 20px;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+            margin-bottom: 30px;
+        }
+        
+        .ai-counter {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .counter-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            background: var(--gradient-gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            color: white;
+        }
+        
+        .counter-value {
+            font-size: 24px;
+            font-weight: 900;
+            font-family: 'Orbitron', monospace;
+        }
+        
+        .counter-label {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+        
+        .ai-plan {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .ai-form {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: var(--border-radius);
+            padding: 30px;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+        }
+        
+        .prompt-examples {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 10px;
+        }
+        
+        .example-btn {
+            padding: 6px 12px;
+            background: rgba(0, 243, 255, 0.1);
+            border: 1px solid rgba(0, 243, 255, 0.3);
+            border-radius: 20px;
+            color: var(--neon-blue);
+            font-size: 12px;
+            cursor: pointer;
+            transition: var(--transition-fast);
+        }
+        
+        .example-btn:hover {
+            background: rgba(0, 243, 255, 0.2);
+        }
+        
+        .ai-settings {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .setting-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        
+        .action-tips {
+            margin-top: 15px;
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+        
+        .ai-results {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: var(--border-radius);
+            padding: 25px;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+        }
+        
+        .results-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .results-actions {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .results-content {
+            min-height: 200px;
+            background: rgba(0, 0, 0, 0.5);
+            border-radius: var(--border-radius);
+            padding: 20px;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+            line-height: 1.6;
+        }
+        
+        .ai-history {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: var(--border-radius);
+            padding: 25px;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+        }
+        
+        .history-item {
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(0, 243, 255, 0.05);
+            margin-top: 15px;
+        }
+        
+        .history-prompt {
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: var(--neon-blue);
+        }
+        
+        .history-result {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+        
+        .history-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+        
+        /* Стили для планировщика */
+        .scheduler-form {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: var(--border-radius);
+            padding: 30px;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+        }
+        
+        .channel-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .content-tools {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .tool-btn {
+            padding: 8px 15px;
+            background: rgba(0, 243, 255, 0.1);
+            border: 1px solid rgba(0, 243, 255, 0.3);
+            border-radius: var(--border-radius);
+            color: var(--neon-blue);
+            font-size: 14px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition-fast);
+        }
+        
+        .tool-btn:hover {
+            background: rgba(0, 243, 255, 0.2);
+        }
+        
+        .file-upload {
+            margin-top: 10px;
+        }
+        
+        .upload-label {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px;
+            background: rgba(0, 243, 255, 0.05);
+            border: 2px dashed rgba(0, 243, 255, 0.3);
+            border-radius: var(--border-radius);
+            cursor: pointer;
+            transition: var(--transition-fast);
+            text-align: center;
+            justify-content: center;
+        }
+        
+        .upload-label:hover {
+            background: rgba(0, 243, 255, 0.1);
+            border-color: var(--neon-blue);
+        }
+        
+        .upload-info {
+            font-size: 12px;
+            color: var(--text-muted);
+            margin-top: 5px;
+            text-align: center;
+        }
+        
+        .media-preview {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 15px;
+        }
+        
+        .schedule-options {
+            display: flex;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .scheduled-posts {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: var(--border-radius);
+            padding: 25px;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+        }
+        
+        .posts-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .posts-list {
+            margin-top: 20px;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 1200px) {
+            .tools-nav {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .tools-main {
+                padding: 120px 0 40px;
+            }
+            
+            .tool-section {
+                padding: 30px;
+            }
+            
+            .format-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .ai-settings {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .tools-title {
+                font-size: 32px;
+                flex-direction: column;
+                gap: 10px;
+            }
+            
+            .tool-header h2 {
+                font-size: 24px;
+            }
+            
+            .tool-section {
+                padding: 20px;
+            }
+            
+            .download-form,
+            .ai-form,
+            .scheduler-form {
+                padding: 20px;
+            }
+            
+            .input-with-button {
+                flex-direction: column;
+            }
+            
+            .results-header,
+            .posts-header {
+                flex-direction: column;
+                gap: 15px;
+                align-items: flex-start;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .tools-nav {
+                flex-direction: column;
+            }
+            
+            .tool-nav-link {
+                min-width: auto;
+            }
+        }
+    </style>
+    
+    <script>
+        // Основные функции для tools.html
+        document.addEventListener('DOMContentLoaded', function() {
+            // Проверяем авторизацию
+            const user = localStorage.getItem('kolesTechUser');
+            if (!user) {
+                alert('Для доступа к инструментам требуется авторизация');
+                window.location.href = 'auth.html';
+                return;
+            }
+            
+            // Навигация по инструментам
+            document.querySelectorAll('.tool-nav-link').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Обновляем URL
+                    const tool = this.getAttribute('data-tool');
+                    window.location.hash = tool;
+                    
+                    // Убираем активный класс у всех
+                    document.querySelectorAll('.tool-nav-link').forEach(l => {
+                        l.classList.remove('active');
+                    });
+                    
+                    document.querySelectorAll('.tool-section').forEach(section => {
+                        section.classList.remove('active');
+                    });
+                    
+                    // Добавляем активный класс текущему
+                    this.classList.add('active');
+                    
+                    // Показываем соответствующую секцию
+                    const section = document.getElementById(tool + 'Section');
+                    if (section) {
+                        section.classList.add('active');
+                    }
+                });
+            });
+            
+            // Проверяем хэш в URL
+            const hash = window.location.hash.substring(1);
+            if (hash) {
+                const link = document.querySelector(`.tool-nav-link[data-tool="${hash}"]`);
+                if (link) {
+                    link.click();
+                }
+            }
+            
+            // Загружаем данные пользователя
+            loadUserData();
+            
+            // Загружаем историю
+            loadDownloadHistory();
+            loadAiHistory();
+            loadScheduledPosts();
+            
+            // Мобильное меню
+            document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+                const nav = document.querySelector('.main-nav');
+                this.classList.toggle('active');
+                nav.classList.toggle('active');
+            });
+            
+            // Аккордеон
+            document.querySelectorAll('.accordion-header').forEach(header => {
+                header.addEventListener('click', function() {
+                    this.parentElement.classList.toggle('active');
+                });
+            });
+            
+            // Загрузка файлов
+            document.getElementById('postMedia').addEventListener('change', function(e) {
+                handleFileUpload(e.target.files);
+            });
+            
+            // Обновляем план в зависимости от качества
+            document.getElementById('videoQuality').addEventListener('change', function() {
+                updateQualityBadge(this.value);
+            });
+        });
+        
+        function loadUserData() {
+            const userData = localStorage.getItem('kolesTechUser');
+            if (!userData) return;
+            
+            const user = JSON.parse(userData);
+            
+            // Обновляем счетчики AI
+            updateAiCounter(user.aiUsed || 0, user.aiLimit || 3);
+            document.getElementById('currentAiPlan').textContent = 
+                user.plan === 'free' ? 'Free' : 
+                user.plan === 'standard' ? 'Standard' : 'Professional';
+        }
+        
+        function updateAiCounter(used, limit) {
+            document.getElementById('aiRequestsCounter').textContent = `${used}/${limit}`;
+        }
+        
+        // Видео загрузчик
+        function pasteFromClipboard() {
+            navigator.clipboard.readText()
+                .then(text => {
+                    document.getElementById('videoUrl').value = text;
+                })
+                .catch(err => {
+                    console.log('Не удалось прочитать буфер обмена:', err);
+                });
+        }
+        
+        function setExampleUrl(platform) {
+            const examples = {
+                youtube: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+                vk: 'https://vk.com/video-123456_123456789',
+                tiktok: 'https://www.tiktok.com/@user/video/1234567890123456789'
+            };
+            
+            document.getElementById('videoUrl').value = examples[platform] || '';
+            document.getElementById('videoUrl').focus();
+        }
+        
+        function updateQualityBadge(quality) {
+            const badge = document.getElementById('qualityBadge');
+            
+            if (quality >= 1440) {
+                badge.textContent = 'Pro';
+                badge.className = 'plan-badge pro';
+            } else {
+                badge.textContent = 'Free';
+                badge.className = 'plan-badge free';
+            }
+        }
+        
+        function startDownload() {
+            const url = document.getElementById('videoUrl').value;
+            const format = document.querySelector('input[name="format"]:checked').value;
+            const quality = document.getElementById('videoQuality').value;
+            
+            if (!url) {
+                alert('Введите ссылку на видео');
+                return;
+            }
+            
+            // Проверяем лимиты для бесплатного тарифа
+            const user = JSON.parse(localStorage.getItem('kolesTechUser') || '{}');
+            if (user.plan === 'free' && quality >= 1440) {
+                alert('Качество 2K и выше доступно только для Pro тарифа');
+                return;
+            }
+            
+            // Показываем загрузку
+            const btn = document.getElementById('downloadBtn');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<div class="spinner"></div> Загрузка...';
+            btn.disabled = true;
+            
+            // Симуляция загрузки
+            setTimeout(() => {
+                // Сохраняем в историю
+                const download = {
+                    id: Date.now(),
+                    url: url,
+                    format: format,
+                    quality: quality,
+                    status: 'completed',
+                    size: format === 'mp3' ? '5.2 MB' : '25.7 MB',
+                    date: new Date().toISOString()
+                };
+                
+                let history = JSON.parse(localStorage.getItem('downloadHistory') || '[]');
+                history.unshift(download);
+                if (history.length > 10) history = history.slice(0, 10);
+                localStorage.setItem('downloadHistory', JSON.stringify(history));
+                
+                // Обновляем историю
+                loadDownloadHistory();
+                
+                // Восстанавливаем кнопку
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+                
+                // Успех
+                alert(`Видео успешно скачано! Размер: ${download.size}`);
+                
+            }, 3000);
+        }
+        
+        function loadDownloadHistory() {
+            const history = JSON.parse(localStorage.getItem('downloadHistory') || '[]');
+            const container = document.getElementById('downloadHistory');
+            
+            if (history.length === 0) {
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <i class="fas fa-clock-rotate-left"></i>
+                        <p>Нет истории загрузок</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            let html = '';
+            history.forEach(item => {
+                const date = new Date(item.date).toLocaleString('ru-RU');
+                html += `
+                    <div class="history-item">
+                        <div class="history-content">
+                            <p><strong>${item.url.substring(0, 50)}...</strong></p>
+                            <div class="history-meta">
+                                <span>${item.format.toUpperCase()} • ${item.quality}p</span>
+                                <span>${item.size}</span>
+                                <span>${date}</span>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            container.innerHTML = html;
+        }
+        
+        // AI Копирайтер
+        function setExamplePrompt(type) {
+            const examples = {
+                post: 'Создай интересный пост про киберпанк технологии для Telegram канала, добавь эмодзи и хештеги',
+                article: 'Напиши статью о будущем AI автоматизации контента, 500 слов',
+                hashtags: 'Предложи 10 релевантных хештегов для поста о технологиях будущего'
+            };
+            
+            document.getElementById('aiPrompt').value = examples[type] || '';
+            document.getElementById('aiPrompt').focus();
+        }
+        
+        function generateWithAI() {
+            const prompt = document.getElementById('aiPrompt').value;
+            const tone = document.getElementById('aiTone').value;
+            const length = document.getElementById('aiLength').value;
+            const language = document.getElementById('aiLanguage').value;
+            
+            if (!prompt.trim()) {
+                alert('Введите запрос для AI');
+                return;
+            }
+            
+            // Проверяем лимиты
+            const user = JSON.parse(localStorage.getItem('kolesTechUser') || '{}');
+            const aiUsed = user.aiUsed || 0;
+            const aiLimit = user.aiLimit || 3;
+            
+            if (aiUsed >= aiLimit) {
+                alert(`Вы исчерпали дневной лимит запросов (${aiLimit}). Улучшите тариф для большего количества запросов.`);
+                return;
+            }
+            
+            // Показываем загрузку
+            const btn = document.getElementById('generateBtn');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<div class="spinner"></div> Генерация...';
+            btn.disabled = true;
+            
+            // Симуляция AI генерации
+            setTimeout(() => {
+                // Примеры ответов AI
+                const responses = {
+                    post: `🚀 **Киберпанк технологии меняют мир!** 🌐\n\nВ эпоху цифровой революции мы стоим на пороге удивительных открытий. Нейросети, VR и AR уже не фантастика, а реальность! 💫\n\n👉 Подписывайтесь, чтобы быть в курсе самых свежих технологических трендов!\n\n#Киберпанк #Технологии #Будущее #AI #Инновации #ЦифроваяРеволюция #Нейросети`,
+                    article: `## Будущее AI автоматизации контента\n\nИскусственный интеллект уже сегодня трансформирует процесс создания контента. От генерации текстов до автоматической публикации — AI становится незаменимым помощником для контент-мейкеров.\n\n### Ключевые тенденции:\n1. Персонализация контента\n2. Автоматизация рутинных задач\n3. Улучшение качества через анализ данных\n\nБудущее за симбиозом человеческого креатива и AI-мощности!`,
+                    hashtags: `#ТехнологииБудущего #AI #ИскусственныйИнтеллект #Киберпанк #Инновации #Цифровизация #Нейросети #МашинноеОбучение #Контент #Автоматизация`
+                };
+                
+                // Выбираем ответ в зависимости от типа запроса
+                let response = '';
+                if (prompt.includes('хештег') || prompt.includes('hashtag')) {
+                    response = responses.hashtags;
+                } else if (prompt.includes('стать') || prompt.includes('article')) {
+                    response = responses.article;
+                } else {
+                    response = responses.post;
+                }
+                
+                // Добавляем информацию о тоне и длине
+                response += `\n\n---\n*Сгенерировано с тоном "${tone}", длиной "${length}", на языке "${language}"*`;
+                
+                // Показываем результат
+                document.getElementById('aiResults').innerHTML = `
+                    <div class="ai-result">
+                        <div class="result-text">${response}</div>
+                        <div class="result-meta">
+                            <span>Токены: 145</span>
+                            <span>Время: 2.3 сек</span>
+                        </div>
+                    </div>
+                `;
+                
+                // Обновляем счетчик
+                user.aiUsed = (user.aiUsed || 0) + 1;
+                localStorage.setItem('kolesTechUser', JSON.stringify(user));
+                updateAiCounter(user.aiUsed, aiLimit);
+                
+                // Сохраняем в историю
+                const aiItem = {
+                    id: Date.now(),
+                    prompt: prompt,
+                    response: response,
+                    tone: tone,
+                    length: length,
+                    language: language,
+                    tokens: 145,
+                    date: new Date().toISOString()
+                };
+                
+                let history = JSON.parse(localStorage.getItem('aiHistory') || '[]');
+                history.unshift(aiItem);
+                if (history.length > 20) history = history.slice(0, 20);
+                localStorage.setItem('aiHistory', JSON.stringify(history));
+                loadAiHistory();
+                
+                // Восстанавливаем кнопку
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+                
+            }, 2000);
+        }
+        
+        function copyAiResult() {
+            const result = document.querySelector('.result-text');
+            if (!result) {
+                alert('Нет результата для копирования');
+                return;
+            }
+            
+            navigator.clipboard.writeText(result.textContent)
+                .then(() => alert('Результат скопирован в буфер обмена!'))
+                .catch(err => console.log('Ошибка копирования:', err));
+        }
+        
+        function loadAiHistory() {
+            const history = JSON.parse(localStorage.getItem('aiHistory') || '[]');
+            const container = document.getElementById('aiHistoryList');
+            
+            if (history.length === 0) return;
+            
+            let html = '';
+            history.forEach(item => {
+                const date = new Date(item.date).toLocaleString('ru-RU');
+                html += `
+                    <div class="history-item">
+                        <div class="history-content">
+                            <p class="history-prompt">${item.prompt.substring(0, 100)}...</p>
+                            <p class="history-result">${item.response.substring(0, 150)}...</p>
+                        </div>
+                        <div class="history-meta">
+                            <span class="history-time">${date}</span>
+                            <span class="history-tokens">${item.tokens} токенов</span>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            container.innerHTML = html;
+        }
+        
+        // Планировщик
+        function handleFileUpload(files) {
+            const preview = document.getElementById('mediaPreview');
+            preview.innerHTML = '';
+            
+            Array.from(files).slice(0, 10).forEach(file => {
+                const reader = new FileReader();
+                
+                reader.onload = function(e) {
+                    const div = document.createElement('div');
+                    div.className = 'media-item';
+                    div.innerHTML = `
+                        <div class="media-thumb">
+                            <i class="fas fa-file"></i>
+                        </div>
+                        <div class="media-info">
+                            <span>${file.name}</span>
+                            <small>${(file.size / 1024 / 1024).toFixed(2)} MB</small>
+                        </div>
+                        <button class="media-remove" onclick="removeMedia(this)">
+                            <i class="fas fa-times"></i>
+                        </button>
+                    `;
+                    preview.appendChild(div);
+                };
+                
+                if (file.type.startsWith('image/')) {
+                    reader.readAsDataURL(file);
+                } else {
+                    reader.readAsText(file);
+                }
+            });
+        }
+        
+        function removeMedia(btn) {
+            btn.closest('.media-item').remove();
+        }
+        
+        function setTime(type) {
+            const now = new Date();
+            let date = new Date();
+            
+            switch(type) {
+                case 'now':
+                    // Оставляем текущее время
+                    break;
+                case 'tomorrow':
+                    date.setDate(now.getDate() + 1);
+                    date.setHours(10, 0, 0); // 10:00 завтра
+                    break;
+                case 'weekend':
+                    // Ближайшая суббота
+                    const day = now.getDay();
+                    const daysToSaturday = day === 6 ? 0 : 6 - day;
+                    date.setDate(now.getDate() + daysToSaturday);
+                    date.setHours(12, 0, 0); // 12:00 в субботу
+                    break;
+            }
+            
+            // Форматируем для datetime-local
+            const formatted = date.toISOString().slice(0, 16);
+            document.getElementById('postSchedule').value = formatted;
+        }
+        
+        function schedulePost() {
+            const channel = document.getElementById('postChannel').value;
+            const content = document.getElementById('postContent').value;
+            const schedule = document.getElementById('postSchedule').value;
+            
+            if (!channel || !content || !schedule) {
+                alert('Заполните все обязательные поля');
+                return;
+            }
+            
+            // Показываем загрузку
+            const btn = document.getElementById('scheduleBtn');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<div class="spinner"></div> Планирование...';
+            btn.disabled = true;
+            
+            // Симуляция планирования
+            setTimeout(() => {
+                const post = {
+                    id: Date.now(),
+                    channel: channel,
+                    content: content,
+                    schedule: schedule,
+                    status: 'scheduled',
+                    mediaCount: document.getElementById('mediaPreview').children.length,
+                    createdAt: new Date().toISOString()
+                };
+                
+                let posts = JSON.parse(localStorage.getItem('scheduledPosts') || '[]');
+                posts.unshift(post);
+                localStorage.setItem('scheduledPosts', JSON.stringify(posts));
+                
+                // Обновляем список
+                loadScheduledPosts();
+                
+                // Очищаем форму
+                document.getElementById('postContent').value = '';
+                document.getElementById('postSchedule').value = '';
+                document.getElementById('mediaPreview').innerHTML = '';
+                
+                // Восстанавливаем кнопку
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+                
+                // Успех
+                alert('Пост успешно запланирован!');
+                
+            }, 1500);
+        }
+        
+        function loadScheduledPosts() {
+            const posts = JSON.parse(localStorage.getItem('scheduledPosts') || '[]');
+            const container = document.getElementById('scheduledPostsList');
+            
+            if (posts.length === 0) {
+                container.innerHTML = `
+                    <div class="empty-state">
+                        <i class="fas fa-calendar"></i>
+                        <p>Нет запланированных постов</p>
+                        <p class="small">Создайте свой первый запланированный пост</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            let html = '';
+            posts.forEach(post => {
+                const date = new Date(post.schedule).toLocaleString('ru-RU');
+                const created = new Date(post.createdAt).toLocaleDateString('ru-RU');
+                
+                html += `
+                    <div class="post-item">
+                        <div class="post-content">
+                            <p>${post.content.substring(0, 100)}...</p>
+                            <div class="post-meta">
+                                <span><i class="fab fa-telegram"></i> ${post.channel}</span>
+                                <span><i class="fas fa-calendar"></i> ${date}</span>
+                                ${post.mediaCount > 0 ? `<span><i class="fas fa-image"></i> ${post.mediaCount} файлов</span>` : ''}
+                            </div>
+                        </div>
+                        <div class="post-actions">
+                            <button class="btn-icon" onclick="editPost(${post.id})" title="Редактировать">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                            <button class="btn-icon" onclick="deletePost(${post.id})" title="Удалить">
+                                <i class="fas fa-trash"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            container.innerHTML = html;
+        }
+        
+        function showUpgradeModal() {
+            alert('Функция улучшения тарифа скоро будет доступна!');
+        }
+    </script>
+</body>
+</html>

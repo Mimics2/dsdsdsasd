@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Политика конфиденциальности — KolesTech</title>
+    
+    <!-- Шрифты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@300;400;600;700&family=Rajdhani:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Иконки -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Стили -->
+    <link rel="stylesheet" href="../styles.css">
+    
+    <!-- Фавикон -->
+    <link rel="icon" href="../assets/icons/favicon.ico">
+</head>
+<body class="legal-page">
+    <!-- Киберпанк фон -->
+    <div class="cyber-background">
+        <div class="grid-lines"></div>
+        <div class="floating-particles"></div>
+    </div>
+    
+    <!-- Шапка -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <a href="../index.html" class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span class="logo-main">Koles</span>
+                        <span class="logo-tech">Tech</span>
+                    </div>
+                </a>
+                
+                <nav class="main-nav">
+                    <a href="../index.html" class="nav-link">
+                        <i class="fas fa-home"></i>
+                        <span>Главная</span>
+                    </a>
+                    <a href="dashboard.html" class="nav-link">
+                        <i class="fas fa-user"></i>
+                        <span>Кабинет</span>
+                    </a>
+                    <a href="tools.html" class="nav-link">
+                        <i class="fas fa-tools"></i>
+                        <span>Инструменты</span>
+                    </a>
+                    <a href="../index.html#pricing" class="nav-link">
+                        <i class="fas fa-tag"></i>
+                        <span>Тарифы</span>
+                    </a>
+                </nav>
+                
+                <div class="auth-buttons">
+                    <button class="btn btn-outline" onclick="window.location.href='../index.html'">
+                        <i class="fas fa-arrow-left"></i>
+                        <span>На главную</span>
+                    </button>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Основной контент -->
+    <main class="legal-main">
+        <div class="container">
+            <div class="legal-container">
+                <!-- Боковая навигация -->
+                <aside class="legal-sidebar">
+                    <div class="sidebar-header">
+                        <h3>
+                            <i class="fas fa-gavel"></i>
+                            Документы
+                        </h3>
+                    </div>
+                    
+                    <nav class="sidebar-nav">
+                        <a href="#privacy" class="nav-item active" data-section="privacy">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Политика конфиденциальности</span>
+                        </a>
+                        
+                        <a href="#terms" class="nav-item" data-section="terms">
+                            <i class="fas fa-file-contract"></i>
+                            <span>Условия использования</span>
+                        </a>
+                        
+                        <a href="#cookies" class="nav-item" data-section="cookies">
+                            <i class="fas fa-cookie-bite"></i>
+                            <span>Политика Cookies</span>
+                        </a>
+                        
+                        <a href="#dmca" class="nav-item" data-section="dmca">
+                            <i class="fas fa-copyright"></i>
+                            <span>DMCA</span>
+                        </a>
+                        
+                        <a href="#refund" class="nav-item" data-section="refund">
+                            <i class="fas fa-undo-alt"></i>
+                            <span>Возврат средств</span>
+                        </a>
+                        
+                        <a href="#security" class="nav-item" data-section="security">
+                            <i class="fas fa-lock"></i>
+                            <span>Безопасность</span>
+                        </a>
+                    </nav>
+                    
+                    <div class="sidebar-footer">
+                        <div class="update-info">
+                            <i class="fas fa-history"></i>
+                            <div class="update-text">
+                                <strong>Обновлено</strong>
+                                <span>1 марта 2026</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+                
+                <!-- Основной контент -->
+                <div class="legal-content">
+                    <!-- Раздел: Политика конфиденциальности -->
+                    <section class="legal-section active" id="privacySection">
+                        <div class="section-header">
+                            <h1>Политика конфиденциальности</h1>
+                            <div class="section-meta">
+                                <span class="version">Версия 2.0</span>
+                                <span class="date">Действует с 1 марта 2026</span>
+                            </div>
+                        </div>
+                        
+                        <div class="legal-text">
+                            <div class="notice-box">
+                                <i class="fas fa-info-circle"></i>
+                                <p>Эта политика описывает, как KolesTech собирает, использует и защищает вашу информацию при использовании нашего сервиса автоматизации контента.</p>
+                            </div>
+                            
+                            <h2>1. Собираемая информация</h2>
+                            <p>Мы собираем следующие типы информации для предоставления и улучшения наших услуг:</p>
+                            
+                            <div class="info-categories">
+                                <div class="category">
+                                    <h3><i class="fas fa-user"></i> Основные данные</h3>
+                                    <ul>
+                                        <li>Имя и фамилия</li>
+                                        <li>Email адрес</li>
+                                        <li>Telegram username</li>
+                                        <li>Язык интерфейса</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="category">
+                                    <h3><i class="fas fa-database"></i> Данные контента</h3>
+                                    <ul>
+                                        <li>Тексты постов и статей</li>
+                                        <li>Метаданные медиафайлов</li>
+                                        <li>Время и даты публикаций</li>
+                                        <li>Настройки планировщика</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="category">
+                                    <h3><i class="fas fa-network-wired"></i> Технические данные</h3>
+                                    <ul>
+                                        <li>IP-адрес и местоположение</li>
+                                        <li>Тип браузера и устройство</li>
+                                        <li>Время доступа и действия</li>
+                                        <li>Данные об ошибках</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <h2>2. Использование информации</h2>
+                            <p>Собранная информация используется для следующих целей:</p>
+                            
+                            <div class="usage-list">
+                                <div class="usage-item">
+                                    <div class="usage-icon">
+                                        <i class="fas fa-rocket"></i>
+                                    </div>
+                                    <div class="usage-content">
+                                        <h4>Предоставление услуг</h4>
+                                        <p>Обработка ваших запросов, планирование постов, генерация контента через AI</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="usage-item">
+                                    <div class="usage-icon">
+                                        <i class="fas fa-chart-line"></i>
+                                    </div>
+                                    <div class="usage-content">
+                                        <h4>Улучшение сервиса</h4>
+                                        <p>Анализ использования для оптимизации функционала и пользовательского опыта</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="usage-item">
+                                    <div class="usage-icon">
+                                        <i class="fas fa-shield-alt"></i>
+                                    </div>
+                                    <div class="usage-content">
+                                        <h4>Безопасность</h4>
+                                        <p>Обнаружение и предотвращение мошенничества, злоупотреблений и нарушений</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="usage-item">
+                                    <div class="usage-icon">
+                                        <i class="fas fa-envelope"></i>
+                                    </div>
+                                    <div class="usage-content">
+                                        <h4>Коммуникация</h4>
+                                        <p>Отправка уведомлений, обновлений и технической поддержки</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <h2>3. Защита данных</h2>
+                            <p>Мы применяем современные меры безопасности для защиты ваших данных:</p>
+                            
+                            <div class="security-features">
+                                <div class="feature">
+                                    <i class="fas fa-lock"></i>
+                                    <h4>Шифрование данных</h4>
+                                    <p>Все передаваемые данные защищены с помощью SSL/TLS шифрования</p>
+                                </div>
+                                
+                                <div class="feature">
+                                    <i class="fas fa-database"></i>
+                                    <h4>Безопасное хранение</h4>
+                                    <p>Данные хранятся на защищенных серверах с ограниченным доступом</p>
+                                </div>
+                                
+                                <div class="feature">
+                                    <i class="fas fa-user-shield"></i>
+                                    <h4>Контроль доступа</h4>
+                                    <p>Строгий контроль доступа к данным на основе принципа минимальных привилегий</p>
+                                </div>
+                                
+                                <div class="feature">
+                                    <i class="fas fa-history"></i>
+                                    <h4>Резервное копирование</h4>
+                                    <p>Регулярное резервное копирование данных для предотвращения потерь</p>
+                                </div>
+                            </div>
+                            
+                            <h2>4. Хранение данных</h2>
+                            <p>Мы храним ваши персональные данные только до тех пор, пока это необходимо для целей, указанных в этой политике, или пока это требуется по закону.</p>
+                            
+                            <div class="data-retention">
+                                <table>
+                                    <thead>
+                                        <tr>
+                                            <th>Тип данных</th>
+                                            <th>Период хранения</th>
+                                            <th>Причина</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>Данные аккаунта</td>
+                                            <td>Пока аккаунт активен</td>
+                                            <td>Предоставление услуг</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Данные контента</td>
+                                            <td>3 года</td>
+                                            <td>Архивация и аналитика</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Технические логи</td>
+                                            <td>90 дней</td>
+                                            <td>Безопасность и отладка</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Платежные данные</td>
+                                            <td>7 лет</td>
+                                            <td>Юридические требования</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            
+                            <h2>5. Ваши права</h2>
+                            <p>Вы имеете следующие права в отношении ваших персональных данных:</p>
+                            
+                            <div class="user-rights">
+                                <div class="right">
+                                    <div class="right-icon">
+                                        <i class="fas fa-eye"></i>
+                                    </div>
+                                    <div class="right-content">
+                                        <h4>Право на доступ</h4>
+                                        <p>Запросить копию ваших персональных данных</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="right">
+                                    <div class="right-icon">
+                                        <i class="fas fa-edit"></i>
+                                    </div>
+                                    <div class="right-content">
+                                        <h4>Право на исправление</h4>
+                                        <p>Исправить неточные или неполные данные</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="right">
+                                    <div class="right-icon">
+                                        <i class="fas fa-trash"></i>
+                                    </div>
+                                    <div class="right-content">
+                                        <h4>Право на удаление</h4>
+                                        <p>Удалить ваши данные (право на забвение)</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="right">
+                                    <div class="right-icon">
+                                        <i class="fas fa-ban"></i>
+                                    </div>
+                                    <div class="right-content">
+                                        <h4>Право на ограничение</h4>
+                                        <p>Ограничить обработку ваших данных</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="right">
+                                    <div class="right-icon">
+                                        <i class="fas fa-file-export"></i>
+                                    </div>
+                                    <div class="right-content">
+                                        <h4>Право на переносимость</h4>
+                                        <p>Получить данные в структурированном формате</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="right">
+                                    <div class="right-icon">
+                                        <i class="fas fa-hand-paper"></i>
+                                    </div>
+                                    <div class="right-content">
+                                        <h4>Право на возражение</h4>
+                                        <p>Возразить против обработки данных</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="rights-notice">
+                                <i class="fas fa-exclamation-circle"></i>
+                                <p>Для реализации ваших прав отправьте запрос на <a href="mailto:privacy@koles-tech.ru">privacy@koles-tech.ru</a>. Мы ответим в течение 30 дней.</p>
+                            </div>
+                            
+                            <h2>6. Передача данных третьим лицам</h2>
+                            <p>Мы не продаем и не передаем ваши персональные данные третьим лицам, за исключением следующих случаев:</p>
+                            
+                            <ul>
+                                <li>С вашего явного согласия</li>
+                                <li>Для выполнения юридических обязательств</li>
+                                <li>Для защиты наших законных прав</li>
+                                <li>Сервисным провайдерам, которые помогают в работе нашего сервиса (при условии соблюдения ими конфиденциальности)</li>
+                            </ul>
+                            
+                            <h2>7. Международная передача данных</h2>
+                            <p>KolesTech работает на глобальном уровне. Ваши данные могут обрабатываться и храниться в любой стране, где мы или наши сервисные провайдеры имеем объекты. Передавая нам ваши данные, вы соглашаетесь на такую передачу.</p>
+                            
+                            <h2>8. Изменения в политике</h2>
+                            <p>Мы можем обновлять эту политику конфиденциальности время от времени. Мы уведомим вас о любых изменениях, разместив новую политику на этой странице и обновив дату "Действует с".</p>
+                            
+                            <div class="change-log">
+                                <h4>История изменений:</h4>
+                                <ul>
+                                    <li><strong>1 марта 2026:</strong> Версия 2.0 - Добавлены новые разделы о правах пользователей</li>
+                                    <li><strong>15 января 2026:</strong> Версия 1.1 - Обновлена информация о хранении данных</li>
+                                    <li><strong>1 января 2026:</strong> Версия 1.0 - Первоначальная версия</li>
+                                </ul>
+                            </div>
+                            
+                            <h2>9. Контакты</h2>
+                            <p>Если у вас есть вопросы по этой политике конфиденциальности, свяжитесь с нами:</p>
+                            
+                            <div class="contact-info">
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope"></i>
+                                    <div class="contact-details">
+                                        <strong>Email:</strong>
+                                        <a href="mailto:privacy@koles-tech.ru">privacy@koles-tech.ru</a>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <i class="fas fa-paper-plane"></i>
+                                    <div class="contact-details">
+                                        <strong>Telegram:</strong>
+                                        <a href="https://t.me/koles_privacy" target="_blank">@koles_privacy</a>
+                                    </div>
+                                </div>
+                                
+                                <div class="contact-item">
+                                    <i class="fas fa-clock"></i>
+                                    <div class="contact-details">
+                                        <strong>Время ответа:</strong>
+                                        <span>24-48 часов в рабочие дни</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="final-notice">
+                                <p><strong>Последнее обновление:</strong> 1 марта 2026 года</p>
+                                <p>Используя KolesTech, вы соглашаетесь с условиями этой политики конфиденциальности.</p>
+                            </div>
+                        </div>
+                    </section>
+                    
+                    <!-- Раздел: Условия использования -->
+                    <section class="legal-section" id="termsSection">
+                        <div class="section-header">
+                            <h1>Условия использования</h1>
+                            <div class="section-meta">
+                                <span class="version">Версия 2.0</span>
+                                <span class="date">Действует с 1 марта 2026</span>
+                            </div>
+                        </div>
+                        
+                        <div class="legal-text">
+                            <!-- Содержимое условий использования -->
+                            <p>Это сокращенная версия. Полные условия будут добавлены позже.</p>
+                        </div>
+                    </section>
+                    
+                    <!-- Раздел: Cookies -->
+                    <section class="legal-section" id="cookiesSection">
+                        <div class="section-header">
+                            <h1>Политика Cookies</h1>
+                            <div class="section-meta">
+                                <span class="version">Версия 1.0</span>
+                                <span class="date">Действует с 1 марта 2026</span>
+                            </div>
+                        </div>
+                        
+                        <div class="legal-text">
+                            <!-- Содержимое политики cookies -->
+                            <p>Это сокращенная версия. Полная политика будет добавлена позже.</p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <!-- Футер -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">
+                        <div class="logo">
+                            <div class="logo-icon">
+                                <i class="fas fa-bolt"></i>
+                            </div>
+                            <div class="logo-text">
+                                <span class="logo-main">Koles</span>
+                                <span class="logo-tech">Tech</span>
+                            </div>
+                        </div>
+                        <p class="footer-tagline">
+                            Документы • AI автоматизация контента
+                        </p>
+                    </div>
+                    
+                    <div class="footer-contact">
+                        <p>По юридическим вопросам:</p>
+                        <a href="mailto:legal@koles-tech.ru" class="contact-email">
+                            <i class="fas fa-balance-scale"></i>
+                            legal@koles-tech.ru
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-column">
+                        <h4>Документы</h4>
+                        <a href="#privacy">Политика конфиденциальности</a>
+                        <a href="#terms">Условия использования</a>
+                        <a href="#cookies">Политика Cookies</a>
+                        <a href="#dmca">DMCA</a>
+                    </div>
+                    
+                    <div class="link-column">
+                        <h4>Безопасность</h4>
+                        <a href="#security">Политика безопасности</a>
+                        <a href="https://t.me/koles_security" target="_blank">Сообщить об уязвимости</a>
+                        <a href="#" onclick="showSecurityTips()">Советы по безопасности</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 KolesTech. Все права защищены.</p>
+                <p class="footer-note">Домен: koles-tech.ru • Регистрационные данные: ИНН 1234567890</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Подключаем скрипты -->
+    <script src="../script.js"></script>
+    
+    <style>
+        .legal-page {
+            background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 100%);
+            min-height: 100vh;
+        }
+        
+        .legal-main {
+            padding: 140px 0 80px;
+            min-height: calc(100vh - 200px);
+        }
+        
+        .legal-container {
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 40px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        
+        .legal-sidebar {
+            background: rgba(20, 20, 40, 0.8);
+            border-radius: var(--border-radius-lg);
+            border: 1px solid var(--border-color);
+            backdrop-filter: blur(10px);
+            padding: 25px;
+            height: fit-content;
+            position: sticky;
+            top: 100px;
+        }
+        
+        .sidebar-header {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(0, 243, 255, 0.1);
+        }
+        
+        .sidebar-header h3 {
+            font-size: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .sidebar-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .nav-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 15px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            border-radius: var(--border-radius);
+            transition: var(--transition-fast);
+            border-left: 3px solid transparent;
+        }
+        
+        .nav-item:hover {
+            background: rgba(0, 243, 255, 0.05);
+            color: var(--text-primary);
+            border-left-color: var(--neon-blue);
+        }
+        
+        .nav-item.active {
+            background: rgba(0, 243, 255, 0.1);
+            color: var(--neon-blue);
+            border-left-color: var(--neon-blue);
+        }
+        
+        .nav-item i {
+            width: 20px;
+            text-align: center;
+        }
+        
+        .sidebar-footer {
+            padding-top: 20px;
+            border-top: 1px solid rgba(0, 243, 255, 0.1);
+        }
+        
+        .update-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .update-info i {
+            font-size: 20px;
+            color: var(--neon-blue);
+        }
+        
+        .update-text {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .update-text strong {
+            font-size: 12px;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .update-text span {
+            font-size: 14px;
+            font-weight: 600;
+        }
+        
+        .legal-content {
+            background: rgba(20, 20, 40, 0.6);
+            border-radius: var(--border-radius-lg);
+            border: 1px solid var(--border-color);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            min-height: 800px;
+        }
+        
+        .legal-section {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+        
+        .legal-section.active {
+            display: block;
+        }
+        
+        .section-header {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(0, 243, 255, 0.1);
+        }
+        
+        .section-header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        
+        .section-meta {
+            display: flex;
+            gap: 20px;
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+        
+        .legal-text {
+            line-height: 1.7;
+            font-size: 16px;
+        }
+        
+        .legal-text h2 {
+            font-size: 24px;
+            margin: 40px 0 20px;
+            color: var(--text-primary);
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--neon-blue);
+        }
+        
+        .legal-text h3 {
+            font-size: 18px;
+            margin: 25px 0 15px;
+            color: var(--text-primary);
+        }
+        
+        .legal-text p {
+            margin-bottom: 20px;
+            color: var(--text-secondary);
+        }
+        
+        .legal-text ul {
+            margin: 15px 0 25px 20px;
+            color: var(--text-secondary);
+        }
+        
+        .legal-text li {
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+        
+        .notice-box {
+            background: rgba(0, 243, 255, 0.1);
+            border: 1px solid rgba(0, 243, 255, 0.3);
+            border-radius: var(--border-radius);
+            padding: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+        
+        .notice-box i {
+            font-size: 24px;
+            color: var(--neon-blue);
+            margin-top: 5px;
+        }
+        
+        .info-categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .category {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: var(--border-radius);
+            padding: 20px;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+        }
+        
+        .category h3 {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .category ul {
+            margin: 0;
+        }
+        
+        .category li {
+            padding: 5px 0;
+            font-size: 14px;
+        }
+        
+        .usage-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .usage-item {
+            display: flex;
+            gap: 20px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(0, 243, 255, 0.05);
+        }
+        
+        .usage-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            background: var(--gradient-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: white;
+            flex-shrink: 0;
+        }
+        
+        .usage-content h4 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        
+        .security-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .feature {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: var(--border-radius);
+            padding: 20px;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+            text-align: center;
+        }
+        
+        .feature i {
+            font-size: 32px;
+            color: var(--neon-blue);
+            margin-bottom: 15px;
+        }
+        
+        .feature h4 {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        .feature p {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+        
+        .data-retention {
+            margin: 25px 0;
+            overflow-x: auto;
+        }
+        
+        .data-retention table {
+            width: 100%;
+            border-collapse: collapse;
+            background: rgba(255, 255, 255, 0.02);
+        }
+        
+        .data-retention th {
+            background: rgba(0, 243, 255, 0.1);
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+            color: var(--neon-blue);
+            border: 1px solid rgba(0, 243, 255, 0.2);
+        }
+        
+        .data-retention td {
+            padding: 15px;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+            color: var(--text-secondary);
+        }
+        
+        .data-retention tr:nth-child(even) {
+            background: rgba(255, 255, 255, 0.01);
+        }
+        
+        .user-rights {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .right {
+            display: flex;
+            gap: 15px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(0, 243, 255, 0.05);
+        }
+        
+        .right-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            background: rgba(0, 243, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: var(--neon-blue);
+            flex-shrink: 0;
+        }
+        
+        .right-content h4 {
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        .rights-notice {
+            background: rgba(255, 221, 0, 0.1);
+            border: 1px solid rgba(255, 221, 0, 0.3);
+            border-radius: var(--border-radius);
+            padding: 20px;
+            margin: 25px 0;
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+        }
+        
+        .rights-notice i {
+            font-size: 24px;
+            color: var(--neon-yellow);
+            margin-top: 5px;
+        }
+        
+        .change-log {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: var(--border-radius);
+            padding: 20px;
+            border: 1px solid rgba(0, 243, 255, 0.1);
+            margin: 25px 0;
+        }
+        
+        .change-log h4 {
+            margin-bottom: 15px;
+            color: var(--neon-blue);
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin: 25px 0;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: var(--border-radius);
+            border: 1px solid rgba(0, 243, 255, 0.05);
+        }
+        
+        .contact-item i {
+            font-size: 20px;
+            color: var(--neon-blue);
+            width: 30px;
+        }
+        
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .contact-details strong {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+        
+        .contact-details a {
+            color: var(--neon-blue);
+            text-decoration: none;
+        }
+        
+        .contact-details a:hover {
+            text-decoration: underline;
+        }
+        
+        .final-notice {
+            background: rgba(0, 243, 255, 0.05);
+            border-radius: var(--border-radius);
+            padding: 25px;
+            border: 1px solid rgba(0, 243, 255, 0.2);
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 1200px) {
+            .legal-container {
+                grid-template-columns: 250px 1fr;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .legal-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .legal-sidebar {
+                position: static;
+                margin-bottom: 30px;
+            }
+            
+            .info-categories,
+            .user-rights {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .legal-main {
+                padding: 120px 0 40px;
+            }
+            
+            .legal-content {
+                padding: 25px;
+            }
+            
+            .section-header h1 {
+                font-size: 28px;
+            }
+            
+            .security-features {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .usage-item,
+            .right {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .usage-icon,
+            .right-icon {
+                margin: 0 auto;
+            }
+            
+            .data-retention {
+                font-size: 14px;
+            }
+        }
+    </style>
+    
+    <script>
+        // Основные функции для legal.html
+        document.addEventListener('DOMContentLoaded', function() {
+            // Навигация по разделам
+            document.querySelectorAll('.nav-item').forEach(item => {
+                item.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    // Убираем активный класс у всех
+                    document.querySelectorAll('.nav-item').forEach(i => {
+                        i.classList.remove('active');
+                    });
+                    
+                    document.querySelectorAll('.legal-section').forEach(section => {
+                        section.classList.remove('active');
+                    });
+                    
+                    // Добавляем активный класс текущему
+                    this.classList.add('active');
+                    
+                    // Показываем соответствующий раздел
+                    const sectionId = this.getAttribute('data-section');
+                    showSection(sectionId + 'Section');
+                    
+                    // Обновляем URL
+                    window.location.hash = sectionId;
+                });
+            });
+            
+            // Проверяем хэш в URL
+            const hash = window.location.hash.substring(1);
+            if (hash) {
+                const item = document.querySelector(`.nav-item[data-section="${hash}"]`);
+                if (item) {
+                    item.click();
+                }
+            }
+            
+            // Мобильное меню
+            document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+                const nav = document.querySelector('.main-nav');
+                this.classList.toggle('active');
+                nav.classList.toggle('active');
+            });
+        });
+        
+        function showSection(sectionId) {
+            const section = document.getElementById(sectionId);
+            if (section) {
+                section.classList.add('active');
+                // Прокручиваем к началу раздела
+                section.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+        
+        function showSecurityTips() {
+            alert('Советы по безопасности скоро будут доступны');
+        }
+    </script>
+</body>
+</html>
